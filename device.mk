@@ -341,6 +341,11 @@ PRODUCT_VENDOR_PROPERTY_BLACKLIST := \
 PRODUCT_PACKAGES += \
     rfs_msm_mpss_readonly_vendor_fsg_symlink
 
+# Properties
+PRODUCT_PACKAGES += \
+    hardware.sku.XT2363-8.prop \
+    hardware.sku.XT2363-9.prop
+
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.multihal \
