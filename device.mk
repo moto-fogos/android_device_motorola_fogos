@@ -440,6 +440,9 @@ PRODUCT_PACKAGES += \
     firmware_wlanmdsp.otaupdate_symlink \
     firmware_wlan_mac.bin_symlink
 
+# Inherit from motocamera blobs
+$(call inherit-product-if-exists, vendor/motorola/motocamera/MotoCamera.mk)
+
 # Inherit from vendor blobs
 $(call inherit-product, vendor/motorola/fogos/fogos-vendor.mk)
 
