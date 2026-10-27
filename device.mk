@@ -335,9 +335,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     rfs_msm_mpss_readonly_vendor_fsg_symlink
 
-# Screen
-TARGET_SCREEN_DENSITY := 280
-
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.multihal
