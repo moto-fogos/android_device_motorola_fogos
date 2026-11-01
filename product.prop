@@ -18,4 +18,4 @@ ro.mot.build.customerid=global
 arm64.memtag.process.system_server=off
 
 # SKU specific properties
-import /product/etc/hardware.sku.${ro.boot.hardware.sku}.prop
+import /product/etc/props/hardware.sku.${ro.boot.hardware.sku}.prop
