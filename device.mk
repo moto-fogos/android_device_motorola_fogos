@@ -153,6 +153,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
     ApertureOverlayFogos \
+    FogosFrameworksAOSPA \
     FrameworkOverlayFogos \
     FrameworkOverlayFogosXT2363-8 \
     FrameworkOverlayFogosXT2363-9 \
