@@ -295,11 +295,8 @@ TARGET_BOARD_PLATFORM := holi
 TARGET_COMMON_QTI_COMPONENTS := \
     adreno \
     bt \
-    display
-
-# Power
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/power/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
+    display \
+    perf
 
 # Properties
 PRODUCT_VENDOR_PROPERTY_BLACKLIST := \
