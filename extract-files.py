@@ -20,11 +20,19 @@ from extract_utils.main import (
 namespace_imports = [
     'device/motorola/fogos',
     'hardware/motorola',
-    'hardware/qcom/display',
-    'hardware/qcom/wlan',
-    'vendor/qcom/opensource/commonsys/display',
-    'vendor/qcom/opensource/commonsys-intf/display',
-    'vendor/qcom/opensource/dataservices',
+    'vendor/qcom/common/system/av',
+    'vendor/qcom/common/system/perf',
+    'vendor/qcom/common/system/telephony',
+    'vendor/qcom/common/system/wfd',
+    'vendor/qcom/common/vendor/adreno/r',
+    'vendor/qcom/common/vendor/display',
+    'vendor/qcom/common/vendor/display/5.4',
+    'vendor/qcom/common/vendor/gps-legacy',
+    'vendor/qcom/common/vendor/keymaster',
+    'vendor/qcom/common/vendor/media/5.4',
+    'vendor/qcom/common/vendor/perf',
+    'vendor/qcom/common/vendor/qseecomd',
+    'vendor/qcom/common/vendor/wlan-legacy',
 ]
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
