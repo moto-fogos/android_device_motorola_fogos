@@ -288,7 +288,8 @@ TARGET_COMMON_QTI_COMPONENTS := \
     bt \
     display \
     perf \
-    telephony
+    telephony \
+    wfd
 
 # Properties
 PRODUCT_VENDOR_PROPERTY_BLACKLIST := \
