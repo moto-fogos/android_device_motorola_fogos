@@ -211,8 +211,6 @@ PRODUCT_PACKAGES += \
     FrameworkOverlayFogos \
     FrameworkOverlayFogosXT2363-8 \
     FrameworkOverlayFogosXT2363-9 \
-    LineageSDKOverlayFogos \
-    LineageSettingsProviderOverlayFogos \
     NcmTetheringOverlay \
     ProductFrameworksOverlayFogos \
     SettingsOverlayFogos \
