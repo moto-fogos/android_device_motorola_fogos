@@ -397,19 +397,7 @@ vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libdpmqmihal.so
 
 # DRM
-vendor/bin/qseecomd
 vendor/etc/gpfspath_oem_config.xml
-vendor/etc/init/qseecomd.rc
-vendor/lib64/libGPreqcancel.so
-vendor/lib64/libGPreqcancel_svc.so
-vendor/lib64/libQSEEComAPI.so
-vendor/lib64/libcpion.so
-vendor/lib64/libdrmfs.so
-vendor/lib64/libdrmtime.so
-vendor/lib64/libops.so
-vendor/lib64/libqisl.so
-vendor/lib64/librpmb.so
-vendor/lib64/libssd.so
 
 # DSP service
 vendor/bin/dspservice
@@ -567,7 +555,6 @@ system/etc/sysconfig/qti_whitelist.xml
 vendor/bin/qmipriod
 vendor/etc/init/qmipriod.rc
 vendor/etc/seccomp_policy/qti-systemd.policy
-vendor/lib/libdiag.so
 vendor/lib/libdsutils.so
 vendor/lib/libidl.so
 vendor/lib/libmdmdetect.so
@@ -581,7 +568,6 @@ vendor/lib/libqmi_common_so.so
 vendor/lib/libqmi_csi.so
 vendor/lib/libqmi_encdec.so
 vendor/lib/libqmiservices.so
-vendor/lib64/libdiag.so
 vendor/lib64/libdsutils.so
 vendor/lib64/libidl.so
 vendor/lib64/libmdmdetect.so
@@ -920,7 +906,6 @@ vendor/etc/thermal-engine.conf
 vendor/app/TimeService/TimeService.apk
 vendor/bin/time_daemon
 vendor/etc/init/init.time_daemon.rc
-vendor/lib64/libtime_genoff.so
 
 # Touchscreen firmware
 vendor/firmware/ILITEK_FW
@@ -929,9 +914,6 @@ vendor/firmware/chipone_firmware.bin
 # Touchscreen firmware (recovery)
 vendor/firmware/ILITEK_FW:recovery/root/vendor/firmware/ILITEK_FW
 vendor/firmware/chipone_firmware.bin:recovery/root/vendor/firmware/chipone_firmware.bin
-
-# Trusted Execution Environment connector
-vendor/lib64/libGPTEE_vendor.so
 
 # Trusted User Interface
 vendor/lib64/vendor.qti.hardware.trustedui@1.0.so
