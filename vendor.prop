@@ -154,7 +154,6 @@ ro.crypto.volume.metadata.method=dm-default-key
 
 # Dalvik
 dalvik.vm.dex2oat-threads=6
-dalvik.vm.dex2oat64.enabled=true
 dalvik.vm.heapgrowthlimit=256m
 dalvik.vm.heapmaxfree=8m
 dalvik.vm.heapminfree=512k
@@ -267,9 +266,6 @@ ro.vendor.sensors.prox_for_call=true
 
 # Shutdown
 sys.vendor.shutdown.waittime=500
-
-# SOC
-ro.soc.manufacturer=QTI
 
 # Stagefright
 debug.stagefright.c2inputsurface=-1
