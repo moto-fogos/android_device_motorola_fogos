@@ -23,7 +23,7 @@ namespace_imports = [
     'device/motorola/fogos',
     'hardware/motorola',
     'hardware/qcom/display',
-    'hardware/qcom-caf/wlan',
+    'hardware/qcom/wlan',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/dataservices',
