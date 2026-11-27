@@ -250,6 +250,7 @@ TARGET_COMMON_QTI_COMPONENTS := \
     gps \
     init \
     media \
+    overlay \
     perf \
     telephony \
     usb \
