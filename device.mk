@@ -266,6 +266,7 @@ TARGET_BOARD_PLATFORM := holi
 # QTI Components
 TARGET_COMMON_QTI_COMPONENTS := \
     adreno \
+    alarm \
     av \
     bt \
     display \
