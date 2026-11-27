@@ -22,12 +22,11 @@ from extract_utils.main import (
 namespace_imports = [
     'device/motorola/fogos',
     'hardware/motorola',
-    'hardware/qcom-caf/sm8350',
+    'hardware/qcom/display',
     'hardware/qcom-caf/wlan',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/dataservices',
-    'vendor/qcom/opensource/display',
 ]
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
@@ -61,11 +60,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/camera/components/com.vidhance.node.processing.so',
     ): blob_fixup()
         .replace_needed('libui.so', 'libui-v34.so'),
-    (
-        'vendor/lib64/libdpps.so',
-        'vendor/lib64/libsnapdragoncolor-manager.so',
-    ): blob_fixup()
-        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/lib64/libmot_chi_desktop_helper.so': blob_fixup()
         .add_needed('libgui_buffer_shim_vendor.so'),
     'vendor/lib64/libwvhidl.so': blob_fixup()
