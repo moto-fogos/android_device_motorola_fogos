@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-COMMON_PATH := device/motorola/sm6375-common
+DEVICE_PATH := device/motorola/fogos
 
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
@@ -97,20 +97,20 @@ TARGET_GRALLOC_HANDLE_HAS_UBWCP_FORMAT := false
 TARGET_ENABLE_MEDIADRM_64 := true
 
 # Filesystem
-TARGET_FS_CONFIG_GEN := $(COMMON_PATH)/config.fs
+TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/config.fs
 
 # HIDL
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
-    $(COMMON_PATH)/compatibility_matrix.xml \
+    $(DEVICE_PATH)/compatibility_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     vendor/motorola/dolby/compatibility_matrix.xml
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
-DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest.xml
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # The prebuilt kernel ships msm_video; expose the Qualcomm hardware Codec2 store.
 SM6375_HW_VIDEO ?= true
 ifeq ($(SM6375_HW_VIDEO),true)
-DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_c2_video.xml
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest_c2_video.xml
 endif
 
 # Metadata
@@ -118,7 +118,6 @@ BOARD_USES_METADATA_PARTITION := true
 
 # Partitions
 -include vendor/lineage/config/BoardConfigReservedSize.mk
--include vendor/halcyon/config/BoardConfigReservedSize.mk
 BOARD_BOOTIMAGE_PARTITION_SIZE := 100663296
 BOARD_DTBOIMG_PARTITION_SIZE := 25165824
 BOARD_VENDOR_BOOTIMAGE_PARTITION_SIZE := 100663296
@@ -141,10 +140,10 @@ TARGET_COPY_OUT_VENDOR := vendor
 TARGET_COPY_OUT_VENDOR_DLKM := vendor_dlkm
 
 # Properties
-TARGET_ODM_PROP += $(COMMON_PATH)/odm.prop
-TARGET_PRODUCT_PROP += $(COMMON_PATH)/product.prop
-TARGET_SYSTEM_EXT_PROP += $(COMMON_PATH)/system_ext.prop
-TARGET_VENDOR_PROP += $(COMMON_PATH)/vendor.prop
+TARGET_ODM_PROP += $(DEVICE_PATH)/odm.prop
+TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
+TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/system_ext.prop
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Recovery
 BOARD_USES_RECOVERY_AS_BOOT := false
@@ -155,7 +154,7 @@ TARGET_NO_RECOVERY := false
 BOARD_EXCLUDE_KERNEL_FROM_RECOVERY_IMAGE := false
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 TARGET_USERIMAGES_USE_F2FS := true
-TARGET_RECOVERY_FSTAB := $(COMMON_PATH)/rootdir/etc/fstab.qcom
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/etc/fstab.qcom
 
 # RIL
 ENABLE_VENDOR_RIL_SERVICE := true
@@ -164,7 +163,7 @@ ENABLE_VENDOR_RIL_SERVICE := true
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include hardware/motorola/sepolicy/qti/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += \
-    $(COMMON_PATH)/sepolicy/vendor \
+    $(DEVICE_PATH)/sepolicy/vendor \
     vendor/motorola/dolby/sepolicy/vendor
 
 # Verified Boot
@@ -212,7 +211,7 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 # inherit from the proprietary version
 include vendor/motorola/sm6375-common/BoardConfigVendor.mk
 
-DEVICE_MANIFEST_FILE += $(COMMON_PATH)/manifest_radio.xml
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest_radio.xml
 $(call soong_config_set,rmnetctl,old_rmnet_data,true)
 
-TARGET_SYSTEM_PROP += $(COMMON_PATH)/system.prop
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop

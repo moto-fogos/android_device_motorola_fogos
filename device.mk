@@ -131,7 +131,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
 
-# Fastbootd (vendor/lineage adds this; vendor/halcyon does not)
+# Fastbootd
 PRODUCT_PACKAGES += \
     fastbootd
 
