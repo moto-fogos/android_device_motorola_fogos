@@ -439,7 +439,6 @@ PRODUCT_PACKAGES += \
     firmware_wlan_mac.bin_symlink
 
 # Inherit from vendor blobs
-$(call inherit-product, vendor/motorola/sm6375-common/sm6375-common-vendor.mk)
 $(call inherit-product, vendor/motorola/fogos/fogos-vendor.mk)
 
 # Kernel headers
