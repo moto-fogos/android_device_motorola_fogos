@@ -257,3 +257,25 @@ dalvik.vm.boot-dex2oat-cpu-set=0,1,2,3,4,5,6,7
 dalvik.vm.boot-dex2oat-threads=8
 dalvik.vm.dex2oat-cpu-set=0,1,2,3,4,5,6,7
 dalvik.vm.dex2oat-threads=6
+
+# Audio
+persist.vendor.audio.fluence.voicecomm=true
+persist.vendor.audio.stereo_speaker.spin.enable=true
+
+# Camera
+persist.vendor.camera.physical.num=3
+
+# Display
+ro.surface_flinger.has_wide_color_display=false
+ro.vendor.display.foss=0
+vendor.display.disable_sdr_dimming=1
+vendor.display.enable_brightness_drm_prop=0
+vendor.display.foss.config=0
+
+# Sensors
+persist.vendor.sensors.enable.mag_filter=true
+persist.vendor.sensors.mot_tap=true
+ro.vendor.sensors.prox_for_call=true
+
+# USB
+ro.vendor.usb.support_analog_audio=false
