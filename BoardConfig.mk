@@ -111,7 +111,14 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     vendor/motorola/dolby/compatibility_matrix.xml
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
-DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
+DEVICE_MANIFEST_FILE += \
+    $(DEVICE_PATH)/manifest.xml \
+    $(DEVICE_PATH)/manifest_camera.xml \
+    $(DEVICE_PATH)/manifest_fingerprint.xml
+
+ODM_MANIFEST_SKUS := b d dn n
+$(foreach sku,$(ODM_MANIFEST_SKUS), \
+    $(eval ODM_MANIFEST_$(call to-upper,$(sku))_FILES := $(DEVICE_PATH)/sku/manifest_$(sku).xml))
 
 # The prebuilt kernel ships msm_video; expose the Qualcomm hardware Codec2 store.
 SM6375_HW_VIDEO ?= true
