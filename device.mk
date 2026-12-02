@@ -119,9 +119,14 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti.recovery
 
 # Camera
+$(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.fogos)
+$(call soong_config_set_bool,libcameraservice,ignore_shutter_order,true)
+
 PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-impl \
-    android.hardware.camera.provider@2.4-service_64
+    android.hardware.camera.provider@2.4-service_64 \
+    libcamera2ndk_vendor \
+    libcameraservice_extension.fogos
 
 # Device ID attestation
 PRODUCT_COPY_FILES += \
