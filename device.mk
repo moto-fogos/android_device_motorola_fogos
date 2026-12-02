@@ -25,35 +25,30 @@ $(call inherit-product, hardware/qcom-caf/common/common.mk)
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
-    FrameworkResOverlayFogos \
-    FrameworksResCommon \
-    FrameworksResFogos \
-    FrameworksResProduct \
-    FrameworksResTarget \
-    FrameworksResXT2363-8 \
-    LineageApertureAppCommon \
-    LineageSdkOverlayCommon \
-    LineageSettingsProviderOverlayCommon \
+    ApertureOverlayFogos \
+    CarrierConfigOverlayFogos \
+    FrameworkOverlayFogos \
+    FrameworkOverlayFogosXT2363-8 \
+    FrameworkOverlayFogosXT2363-9 \
+    LineageSDKOverlayFogos \
+    LineageSettingsProviderOverlayFogos \
     NcmTetheringOverlay \
     NfcOverlayFogos \
-    SettingsOverlayXT2363-1 \
-    SettingsOverlayXT2363-2 \
-    SettingsOverlayXT2363-3 \
-    SettingsOverlayXT2363-5 \
-    SettingsOverlayXT2363-8 \
-    SettingsProviderResCommon \
-    SettingsProviderResFogos \
-    SettingsProviderResXT2363-8 \
-    SettingsResCommon \
-    SettingsResFogos \
+    ProductFrameworksOverlayFogos \
+    SettingsOverlayFogos \
+    SettingsOverlayFogosXT2363-1 \
+    SettingsOverlayFogosXT2363-2 \
+    SettingsOverlayFogosXT2363-3 \
+    SettingsOverlayFogosXT2363-5 \
+    SettingsOverlayFogosXT2363-8 \
+    SettingsOverlayFogosXT2363-9 \
+    SettingsProviderOverlayFogos \
     SystemUIOverlayFogos \
-    SystemUIResCommon \
-    SystemUIResFogos \
-    TelephonyResCommon \
-    TelephonyResProduct \
+    TelephonyOverlayFogos \
+    TelephonyProductOverlayFogos \
     WifiOverlayFogos \
-    WifiResCommon \
-    WifiResTarget
+    WifiOverlayFogosXT2363-8 \
+    WifiOverlayFogosXT2363-9
 
 # A/B
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
@@ -458,7 +453,3 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     external/wireless-regdb/regulatory.db:$(TARGET_COPY_OUT_VENDOR)/firmware/regulatory.db \
     external/wireless-regdb/regulatory.db.p7s:$(TARGET_COPY_OUT_VENDOR)/firmware/regulatory.db.p7s
-
-PRODUCT_PACKAGES += CarrierConfigOverlaySm6375
-
-PRODUCT_PACKAGES += TelephonyOverlaySm6375
