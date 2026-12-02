@@ -427,12 +427,12 @@ vendor/bin/qdcmss|69a37106bc536c39824329a0d94314ef7d400229
 vendor/etc/init/qdcmss.rc|53d78d686678c4f923a9ec4ace7d4d3575b13788
 vendor/lib64/libcolor-default.so|747474b28646d835c4ba802714b5f26caa42b547
 vendor/lib64/libdigital-dimming.so|5afb125a7841b8492af882cc0897d83f65ba66ce
-vendor/lib64/libdpps.so|73af592945b5d380c686b5fff6df10cde46c619e
+vendor/lib64/libdpps.so|73af592945b5d380c686b5fff6df10cde46c619e|73af592945b5d380c686b5fff6df10cde46c619e
 vendor/lib64/libmemutils.so|0837f29c68973b60e119328e0e277aa0b6c10a99
 vendor/lib64/libqdcm-algo.so|ea035689807925fe3c68088ae2bb446e5a3fe69d
 vendor/lib64/libqdcm-json-mode-parser.so|b5f62bec0d11055cb628bf16a7c86f2519b1251f
 vendor/lib64/libqdcm-mode-parser.so|9b50d644ebbb2ba5e8f44483fe19a1fd10e3a0b4
-vendor/lib64/libsnapdragoncolor-manager.so|cbd6c5a8115053c1fb593cf73de6f5afcae5ff42
+vendor/lib64/libsnapdragoncolor-manager.so|cbd6c5a8115053c1fb593cf73de6f5afcae5ff42|cbd6c5a8115053c1fb593cf73de6f5afcae5ff42
 vendor/lib64/libsnapdragoncolor-qdcm.so|4f4b52270b691d3167cd8285253f101b8d96336c
 
 # Display Postprocessing - from malmo_g W1UOS36H.35-39-8
@@ -566,7 +566,7 @@ vendor/bin/hw/android.hardware.gnss-aidl-service-qti|b1332dff91792f4d786d7634808
 vendor/bin/loc_launcher|0b495a60aed74c206df2048cd78c0c34c13793e5
 vendor/bin/lowi-server|c60a4bebe532fba3fbb93e08481aa975edb26c1f
 vendor/bin/mlid|5d787fb2a4edc6392b37e1b634bdb2ebeb507571
-vendor/bin/xtra-daemon|f41adea1abc6a67dc5e4a6e323d5401959250daf
+vendor/bin/xtra-daemon|f41adea1abc6a67dc5e4a6e323d5401959250daf|f41adea1abc6a67dc5e4a6e323d5401959250daf
 vendor/bin/xtwifi-client|4cf183b7789a04900cce39fecff86f608d6e78d2
 vendor/etc/apdr.conf|7b7e8466167e7ac3b6b32c6a4a44f197ee8da9d0
 vendor/etc/batching.conf|2cf9066e8477cf71add51969508eaa9bf0815108
@@ -596,7 +596,7 @@ vendor/lib64/libgnss.so|dd171c185e08056485072693d64cc97d9e438556
 vendor/lib64/libgnsspps.so|a9e70008bd8ab7e0c56e6b40b2816038889bd584
 vendor/lib64/libgps.utils.so|13e96abb4e2c3e22297cb020e73086a068bb3493
 vendor/lib64/libizat_client_api.so|d3766acc88db7ded7ba88441e87ff2f17dda199f
-vendor/lib64/libizat_core.so|fe088df3e40c046714edf7db275157146dd5a047
+vendor/lib64/libizat_core.so|fe088df3e40c046714edf7db275157146dd5a047|fe088df3e40c046714edf7db275157146dd5a047
 vendor/lib64/liblbs_core.so|ffc7c9b3cf20ed14d2d4f2ab28fbd6e526692e9c
 vendor/lib64/libloc_api_v02.so|eb1dc0603688784f27226ad4c10f21e95a60b3d9
 vendor/lib64/libloc_api_wds.so|205b9505f557b91b7f098aff02fad3fd7bb55eb8
@@ -646,10 +646,10 @@ vendor/lib64/libOpenCL.so|29fbdea43d84c6ee0cde29feaf2af8535e3ca2e3
 vendor/lib64/libOpenCL_adreno.so|ea08d0843179482ed3a83ee464df5b2929ee0f76
 
 # Graphics Adreno firmware - stock
-modem/image/a615_zap.b00:vendor/firmware/a615_zap.b00
-modem/image/a615_zap.b01:vendor/firmware/a615_zap.b01
-modem/image/a615_zap.b02:vendor/firmware/a615_zap.b02
-modem/image/a615_zap.mdt:vendor/firmware/a615_zap.mdt
+modem/image/a615_zap.b00:vendor/firmware/a615_zap.b00|1f966d9754aa6b971d39f5b3d9637480e67aa3fe
+modem/image/a615_zap.b01:vendor/firmware/a615_zap.b01|9a1be1c3c72e44a853497f56bf128dbb7882f01f
+modem/image/a615_zap.b02:vendor/firmware/a615_zap.b02|4ae54047f9629f2470a5d58f3940c5eb51298b96
+modem/image/a615_zap.mdt:vendor/firmware/a615_zap.mdt|94f880004b98e593879681de9752d07246167a62
 vendor/firmware/a619_gmu.bin
 vendor/firmware/a630_sqe.fw
 vendor/firmware/a660_gmu.bin
@@ -694,7 +694,7 @@ vendor/bin/init.mmi.shutdown.sh|51dd35824d4dd4429240655710fbbaecae937f43
 vendor/bin/init.mmi.touch.sh|1b3b3815d9a332176f6161cdaafe70ec33a9a0ba
 vendor/bin/init.mmi.usb.sh|004e0cacaa95667777c78b8a8b42a415d6e9fc3f
 vendor/bin/init.mmi.wlan-getlogs.sh|ee655937b79b217ef490b339a45b98ee9151246d
-vendor/bin/init.oem.hw.sh|f7344727287b39a44fe837d54f33a8b49f18ae65
+vendor/bin/init.oem.hw.sh|f7344727287b39a44fe837d54f33a8b49f18ae65|f7344727287b39a44fe837d54f33a8b49f18ae65
 vendor/bin/init.qcom.class_core.sh|543cc97ccf4ba1ae04e2ce85f2afc24fe1b79e1f
 vendor/bin/init.qcom.coex.sh|c61fd5f9a76284cdf21e496e5bb801aae0230d68
 vendor/bin/init.qcom.early_boot.sh|feffab5aa0623d6b70bec61969969994d202032c
@@ -739,10 +739,10 @@ vendor/lib64/libqtikeymaster4.so
 # Media - from malmo_g W1UOS36H.35-39-8
 system_ext/lib64/libmmosal.so|758415a049b0cce2f41d9f8b33e8f7da441972d4
 system_ext/lib64/libmmparser_lite.so|ef94ae07ad3a8484540a55d6aad9dd7b3bd4b060
-vendor/bin/hw/vendor.qti.media.c2@1.0-service|0b2530b083ad67d077a4175fb47528f00479a443
+vendor/bin/hw/vendor.qti.media.c2@1.0-service|0b2530b083ad67d077a4175fb47528f00479a443|0b2530b083ad67d077a4175fb47528f00479a443
 vendor/etc/init/vendor.qti.media.c2@1.0-service.rc|542d2ae2a92ee21dbb63716ff49392e8e6e433f4
 vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy|1bd2621778d771207bdb1ad5ae902966fe3de683
-vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy|4cb2e9888dfe003a90add489200e9e00526cbba5
+vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy|4cb2e9888dfe003a90add489200e9e00526cbba5|4cb2e9888dfe003a90add489200e9e00526cbba5
 vendor/lib64/libAlacSwDec.so|b1383daf07959ccbf44e7324b1582cf14ddb3346
 vendor/lib64/libApeSwDec.so|a4cb3a39df27f9eb00ebb463c608c0769a614def
 vendor/lib64/libdsd2pcm.so|59018366b7027a049691d2bd3e777aef839afa3d
@@ -756,7 +756,7 @@ vendor/lib64/qti.video.utils.videobufferlayout.so|ac30c9fdaf628846a45a08e26f21f2
 vendor/bin/init.qti.media.sh|90632fccc25243bffa54334abd3a7d4c16ccad51
 vendor/etc/init/init.qti.media.rc|ef1332dce782443ffbd36b28c8349611535c6d5a
 vendor/etc/media_codecs_performance_blair.xml|755e5240e1ea24601b678687a675c07621edfe6f
-vendor/etc/media_profiles_blair.xml|ea136467ac7eca4f3660eb38bcc929526ddd62a4
+vendor/etc/media_profiles_blair.xml|ea136467ac7eca4f3660eb38bcc929526ddd62a4|ea136467ac7eca4f3660eb38bcc929526ddd62a4
 
 # Media Configs - from malmo_g W1UOS36H.35-39-8 / veux_global V13.0.5.0.SKCMIXM
 vendor/etc/media_codecs_blair.xml|88e0978ce3b82bd74a752596a1439766d4af9fd6|4a4ee052f3d6208bb01d1a3f6dab116548a5e9de
@@ -818,11 +818,11 @@ vendor/lib64/hw/vendor.qti.hardware.alarm-impl.so|8b311b33b7b5b72ed79d6a6d41ed76
 vendor/lib64/vendor.qti.hardware.alarm-V1-ndk.so|6505736e95af8c90d5b67aae59af680580b9725c
 
 # QCC - from malmo_g W1UOS36H.35-39-8
-vendor/bin/qcc-vendor|73de61abcfa76f51f173ed1465761aa27b4f096f
+vendor/bin/qcc-vendor|73de61abcfa76f51f173ed1465761aa27b4f096f|73de61abcfa76f51f173ed1465761aa27b4f096f
 vendor/etc/init/init.qccvendor.rc|4eca90c441703c63c30b853f57c85d7a2411920d
 vendor/etc/vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml|15e7d67fdb4ba7783e36bcbc081a3563053e8a0c
 vendor/lib64/libqcc_file_agent.so|6c8d080903ddb9704ccd7bf2bf933e9c5d046fcc
-vendor/lib64/libqcc_sdk.so|ef02afa6e01a7785bd49f8fbe309171e3c6a708a
+vendor/lib64/libqcc_sdk.so|ef02afa6e01a7785bd49f8fbe309171e3c6a708a|ef02afa6e01a7785bd49f8fbe309171e3c6a708a
 vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so|e9c1946b571a1731bc80ac796ed74e171a1facb6
 vendor/lib64/vendor.qti.hardware.qccsyshal@1.1.so|86ca24f17f5912347b0a74290bbf4da4a885dad6
 vendor/lib64/vendor.qti.hardware.qccsyshal@1.2.so|77569e006ad5cbde9e7deb4a40f84c78e3b25db5
@@ -1301,7 +1301,7 @@ vendor/etc/init/vendor.sensors.sscrpcd.rc|df52901f1ad0fbc97d6070e28896a6be401548
 vendor/etc/vintf/manifest/vendor-qti-hardware-sensorscalibrate.xml|7c0c4b82eee49ed249f406a7ad45a08c31713e4c
 vendor/lib64/libsdsprpc.so|2572111e5df84f71e7c956490f1425ed4ce49df1
 vendor/lib64/libsensorcal.so|a6ecd3d00467d6650d201e915531ec009c68ef3c
-vendor/lib64/libsensorndkbridge.so|03092c4573881bf2c3fcbeec3f39140b375d1c74
+vendor/lib64/libsensorndkbridge.so|03092c4573881bf2c3fcbeec3f39140b375d1c74|03092c4573881bf2c3fcbeec3f39140b375d1c74
 vendor/lib64/libsensorslog.so|ef5fae6680d7611c245de33c3e42bc3d9fe04de0
 vendor/lib64/libsns_device_mode_stub.so|6ebea900d620149edf81c156bfef569fad1ea340
 vendor/lib64/libsns_fastRPC_util.so|e114b53d63c1966c1f436fe6e3564f5b09eeec8b
@@ -1364,8 +1364,8 @@ vendor/etc/thermal-engine-fogos.conf
 vendor/etc/thermal-engine.conf
 
 # Thermal - from malmo_g W1UOS36H.35-39-8
-vendor/bin/thermal-engine-v2|2be47a67bd0fc319b99d0e4ddba06b1610827d1b
-vendor/etc/init/init_thermal-engine-v2.rc|8c5e6cb8131c75b9fb6429ae5aef02f0c3a0e28b
+vendor/bin/thermal-engine-v2|2be47a67bd0fc319b99d0e4ddba06b1610827d1b|2be47a67bd0fc319b99d0e4ddba06b1610827d1b
+vendor/etc/init/init_thermal-engine-v2.rc|8c5e6cb8131c75b9fb6429ae5aef02f0c3a0e28b|8c5e6cb8131c75b9fb6429ae5aef02f0c3a0e28b
 vendor/lib64/libthermalclient.so|23b533c9557c466008dc66cde48705be96fb6d82
 
 # Time Services - from malmo_g W1UOS36H.35-39-8
@@ -1435,10 +1435,10 @@ system_ext/lib64/libwfdconfigutils.so|0ff9dd9108677da94f05aeae636bb4bb89adef05
 system_ext/lib64/libwfddisplayconfig.so|6d5ed77a65d765e48a23f3519c6c7a5005945086
 system_ext/lib64/libwfdmminterface.so|cc61087a298aff53c32832cac5256606e202ce29
 system_ext/lib64/libwfdmmsink.so|122c1e66fc0e922dadb138be865c07dc2a28cd63
-system_ext/lib64/libwfdmmsrc_system.so|03012df1d5200fabc1d51c13506e59558218a507
-system_ext/lib64/libwfdnative.so;SYMLINK=system_ext/priv-app/WfdService/lib/arm64/libwfdnative.so|6e1fa5c51a1e7f2c23c5cee030c1ba5e62dabfb1
+system_ext/lib64/libwfdmmsrc_system.so|03012df1d5200fabc1d51c13506e59558218a507|03012df1d5200fabc1d51c13506e59558218a507
+system_ext/lib64/libwfdnative.so;SYMLINK=system_ext/priv-app/WfdService/lib/arm64/libwfdnative.so|6e1fa5c51a1e7f2c23c5cee030c1ba5e62dabfb1|6e1fa5c51a1e7f2c23c5cee030c1ba5e62dabfb1
 system_ext/lib64/libwfdrtsp.so|bd7e26557b753214be53c233c3e2deac062c269c
-system_ext/lib64/libwfdservice.so|434daf60255208572a715cb07887640947334633
+system_ext/lib64/libwfdservice.so|434daf60255208572a715cb07887640947334633|434daf60255208572a715cb07887640947334633
 system_ext/lib64/libwfdsinksm.so|0ad7086e7231b43db55bed59a44bd9dab5385b51
 system_ext/lib64/libwfduibcinterface.so|de8ae1660abbd14a6df278ae3e0e56296cefea19
 system_ext/lib64/libwfduibcsink.so|2f6debd17ed86e0fc73502b6318f5704dec8c4fa
