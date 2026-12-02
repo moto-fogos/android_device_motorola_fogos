@@ -16,6 +16,7 @@ TARGET_CPU_VARIANT := generic
 TARGET_CPU_VARIANT_RUNTIME := kryo300
 
 # Bootloader
+TARGET_BOOTLOADER_BOARD_NAME := fogos
 TARGET_NO_BOOTLOADER := true
 
 # Kernel
@@ -49,6 +50,9 @@ BOARD_KERNEL_CMDLINE := \
     ip6table_raw.raw_before_defrag=1 \
     iptable_raw.raw_before_defrag=1 \
     androidboot.selinux=enforcing \
+    androidboot.hab.product=fogos \
+    androidboot.hab.cid=50 \
+    androidboot.hab.csv=8 \
     log_buf_len=2M \
     pstore.compress=none
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/modules.load.recovery))
@@ -89,6 +93,8 @@ AUDIO_FEATURE_ENABLED_GKI := true
 AUDIO_FEATURE_ENABLED_HAL_V7 := true
 
 # Display
+TARGET_SCREEN_DENSITY := 280
+TARGET_RECOVERY_UI_MARGIN_HEIGHT := 90
 TARGET_USES_COLOR_METADATA := true
 TARGET_USES_DISPLAY_RENDER_INTENTS := true
 TARGET_USES_GRALLOC4 := true
@@ -129,7 +135,9 @@ BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_MOT_DP_GROUP_PARTITION_LIST := product system system_ext vendor vendor_dlkm
+BOARD_MOT_DP_GROUP_SIZE := 5901385728
 BOARD_SUPER_PARTITION_GROUPS := mot_dp_group
+BOARD_SUPER_PARTITION_SIZE := 5905580032
 BOARD_FLASH_BLOCK_SIZE := 131072 # (BOARD_KERNEL_PAGESIZE * 32)
 BOARD_EROFS_COMPRESSOR := lz4
 BOARD_EROFS_PCLUSTER_SIZE := 262144
@@ -166,8 +174,14 @@ BOARD_VENDOR_SEPOLICY_DIRS += \
     $(DEVICE_PATH)/sepolicy/vendor \
     vendor/motorola/dolby/sepolicy/vendor
 
+# Security patch levels
+BOOT_SECURITY_PATCH := 2025-03-01
+VENDOR_SECURITY_PATCH := 2026-09-01
+
 # Verified Boot
 BOARD_AVB_ENABLE := true
+BOARD_AVB_ROLLBACK_INDEX := 16
+BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 16
 
 ifneq ($(wildcard vendor/lineage-priv/keys/avb_vbmeta.pem),)
 AVB_CUSTOM_ALGORITHM := SHA256_RSA4096
@@ -210,6 +224,7 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # inherit from the proprietary version
 include vendor/motorola/sm6375-common/BoardConfigVendor.mk
+include vendor/motorola/fogos/BoardConfigVendor.mk
 
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest_radio.xml
 $(call soong_config_set,rmnetctl,old_rmnet_data,true)
