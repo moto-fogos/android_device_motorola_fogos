@@ -49,3 +49,9 @@ sh_binary {
     src: "rootdir/bin/init.mmi.hw.sh",
     vendor: true,
 }
+
+sh_binary {
+    name: "init.oem.fingerprint2.sh",
+    src: "rootdir/bin/init.oem.fingerprint2.sh",
+    vendor: true,
+}
