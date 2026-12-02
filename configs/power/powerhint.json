@@ -198,6 +198,16 @@
         ""
       ],
       "Type": "Property"
+    },
+    {
+      "Name": "DoubleTapToWake",
+      "Path": "/sys/class/touchscreen/primary/gesture",
+      "Values": [
+        "49",
+        "48"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
     }
   ],
   "Actions": [
@@ -428,6 +438,12 @@
       "Node": "GPUMinFreq",
       "Duration": 0,
       "Value": "650000000"
+    },
+    {
+      "PowerHint": "DOUBLE_TAP_TO_WAKE",
+      "Node": "DoubleTapToWake",
+      "Duration": 0,
+      "Value": "49"
     },
     {
       "PowerHint": "LAUNCH",
