@@ -1,3 +1,6 @@
+# Extracted from fogos_g V1UGS35H.75-14-9-3-1-4
+# Pinned blobs from malmo_g W1UOS36H.35-39-8 and veux_global V13.0.5.0.SKCMIXM
+
 # ADSP modules
 vendor/lib/rfsa/adsp/bm2n06.bin
 vendor/lib/rfsa/adsp/bm2n08.bin
@@ -11,8 +14,8 @@ vendor/lib/rfsa/adsp/libapps_mem_heap.so
 vendor/lib/rfsa/adsp/libbitml_nsp_skel.so
 vendor/lib/rfsa/adsp/libbitml_nsp_v2_skel.so
 vendor/lib/rfsa/adsp/libcamera_nn_skel.so
-vendor/lib/rfsa/adsp/libdspCV_skel.so
 vendor/lib/rfsa/adsp/libdsp_streamer_binning.so
+vendor/lib/rfsa/adsp/libdspCV_skel.so
 vendor/lib/rfsa/adsp/libfastcvadsp.so
 vendor/lib/rfsa/adsp/libfastcvdsp_skel.so
 vendor/lib/rfsa/adsp/libhdr_skel.so
@@ -23,23 +26,290 @@ vendor/lib/rfsa/adsp/libscveT2T_skel.so
 vendor/lib/rfsa/adsp/libsns_device_mode_skel.so;SYMLINK=vendor/lib64/rfsa/adsp/libsns_device_mode_skel.so
 vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so;SYMLINK=vendor/lib64/rfsa/adsp/libsns_low_lat_stream_skel.so
 
-# Diag
-system/lib64/vendor.qti.diaghal-V1-ndk.so:system_ext/lib64/vendor.qti.diaghal-V1-ndk.so
+# Android 17 HEIF compatibility - from malmo_g W1UOS36H.35-39-8
+system/lib64/libheif.so|839b57e8febf1198e81689a51e597068401a47dc
 
-# Mink-Lowi Interface daemon
-vendor/lib64/libminksocket.so
+# APR/Q6 ACDB, configs and loader for audio.primary.fogos
+vendor/etc/acdbdata/adsp_avs_config.acdb
+vendor/etc/acdbdata/Bluetooth_cal.acdb
+vendor/etc/acdbdata/General_cal.acdb
+vendor/etc/acdbdata/Global_cal.acdb
+vendor/etc/acdbdata/Handset_cal.acdb
+vendor/etc/acdbdata/Hdmi_cal.acdb
+vendor/etc/acdbdata/Headset_cal.acdb
+vendor/etc/acdbdata/nn_ns_models/candidate__2.7.1.31__3.0.0__eai_1.10_enpu1.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.6.1_0.0__eai_v1.10.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.6.3_0.0__3.0.0_0.0__eai_1.10.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.6.3_0.0__3.0.0_0.0__eai_1.36_enpu2.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.7.4_0.0__3.0.0_0.0__eai_1.10_enpu1.pmd
+vendor/etc/acdbdata/Speaker_cal.acdb
+vendor/etc/audio_io_policy.conf
+vendor/etc/audio_platform_info.xml
+vendor/etc/sound_trigger_mixer_paths.xml
+vendor/etc/sound_trigger_platform_info.xml
+vendor/lib64/libacdb-fts.so
+vendor/lib64/libacdbloader.so
+vendor/lib64/libacdbrtac.so
+vendor/lib64/libadiertac.so
+vendor/lib64/libaudcal.so
 
-# Snapdragon Computer Vision Engine
-vendor/lib64/libscveCommon.so
-vendor/lib64/libscveCommon_stub.so
-vendor/lib64/libscveObjectSegmentation.so
-vendor/lib64/libscveObjectSegmentation_stub.so
-vendor/lib64/libscveObjectTracker.so
-vendor/lib64/libscveObjectTracker_stub.so
+# Audio firmware
+vendor/firmware/fs1815.fsm
+
+# Bluetooth - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti|86ed76e6cab9d47901aa3470e000e71044e9cd6c
+vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc|f4ee3b2da2b08647447869ade86ec63f7340accc
+vendor/lib64/btaudio_offload_if.so|6d594708a83b97446220c087aa3c9c8b3beb6790
+vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so|cbdf985e1a77309df96ff3ad029b0a2291395df2
+vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so|33e5f6c59b68c4a2488b38ff0280667cd0d783ab
+vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so|d3040bef55a36a97c52afdd719850d9e9fc62fd8
+vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so|06dcc5c90bb35017e80c3e5df5540536db6b384f
+vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so|16fa17b54713ad187a4c58d906af92ee206f3e1f
+vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so|f92dc1271d29ca9e850a8e4af2ef88d44115b397
+vendor/lib64/libbluetooth_audio_session_qti.so|e1c543830fd37dc3fda25245aba6b8e5aa5b26f8
+vendor/lib64/libbluetooth_audio_session_qti_2_1.so|7a9ec2a1dabf089a93c0a114ec5a7ac64692b20f
+vendor/lib64/libbtnv.so|aabb1b3ab59fcc8f58d196281479e838e3325c33
+vendor/lib64/libsoc_helper.so|629bb2e9915cdb29212873bf00c3467264b60559
+vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so|b3bc25aa3693e6c435c79d0363a4cf40155a1ca4
+vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so|dc749e0bc18abbf2f27593b68fb8ec986b58b0e8
+vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so|f626e682fcfab87eea96dc7a64f7d6d00485c591
+
+# CACert - from malmo_g W1UOS36H.35-39-8
+vendor/app/CACertService/CACertService.apk|b95321ffb19703d06323e99aca0913a29ba5cb59
+vendor/lib64/libcacertclient.so|2d0ae7b9d49d40c4ac4142ec21d715f3762836f3
+vendor/lib64/libjnihelper.so|541107ad936e0b34c869b4977817c550bbce55a6
+vendor/lib64/vendor.qti.hardware.cacert@1.0.so|f6efd48c2f932165616b420402e36ff4dd79b82a
+
+# Camera
+vendor/etc/bst_3ddns_1.cfg
+vendor/etc/bst_3ddns_2.cfg
+vendor/etc/bst_3ddns_3.cfg
+vendor/etc/bstconfig/hdrcfg.cfg
+vendor/etc/pwr/PowerFeatureConfig.xml
+vendor/etc/pwr/VideoPowerOptFeature.xml
+vendor/lib64/camera/fdconfigpreview.bin
+vendor/lib64/camera/fdconfigpreviewlite.bin
+vendor/lib64/camera/fdconfigvideo.bin
+vendor/lib64/camera/fdconfigvideolite.bin
+vendor/lib64/com.qti.chiusecaseselector.so
+vendor/lib64/com.qti.settings.mannar.so
+vendor/lib64/com.qti.stats.common.so
+vendor/lib64/com.qualcomm.mcx.distortionmapper.so
+vendor/lib64/com.qualcomm.mcx.linearmapper.so
+vendor/lib64/com.qualcomm.mcx.policy.mfl.so
+vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
+vendor/lib64/hw/camera.qcom.so
+vendor/lib64/hw/com.qti.chi.override.so
+vendor/lib64/libaidenoiser.so
+vendor/lib64/libaidenoiserv2.so
+vendor/lib64/libancbase_fd.so
+vendor/lib64/libAncFaceDetect.so
+vendor/lib64/libarcsoft_chi_utils.so
+vendor/lib64/libarcsoft_portrait_super_night_se_raw.so
+vendor/lib64/libarcsoft_super_night_raw.so
+vendor/lib64/libarcsoft_super_night_se_raw.so
+vendor/lib64/libbitmlengine.so
+vendor/lib64/libbitmlenginev2.so
+vendor/lib64/libBST3DDNS.so
+vendor/lib64/libBSTHDRDETECT.so
+vendor/lib64/libBSTMultiExpoGainHDR.so
+vendor/lib64/libBSTNodeUtils.so
+vendor/lib64/libc2d_helper.so
+vendor/lib64/libcamera_nn_stub.so
+vendor/lib64/libcamerapostproc.so
+vendor/lib64/libcamxexternalformatutils.so
+vendor/lib64/libcamxfacialfeatures.so
+vendor/lib64/libcamxfdalgo.so
+vendor/lib64/libcamxfdengine.so
+vendor/lib64/libcamxifestriping.so
+vendor/lib64/libcamximageformatutils.so
+vendor/lib64/libcamxqsatalgo.so
+vendor/lib64/libcamxstatscore.so
+vendor/lib64/libcamxswispiqmodule.so
+vendor/lib64/libcamxswprocessalgo.so
+vendor/lib64/libcamxtintlessalgo.so
+vendor/lib64/libchilog.so
+vendor/lib64/libcom.qti.chinodeutils.so
+vendor/lib64/libhdr_impl.so
+vendor/lib64/libipebpsstriping.so
+vendor/lib64/libipebpsstriping170.so
+vendor/lib64/libjpege.so
+vendor/lib64/liblowlight_ai_portrait.arcsoft.so
+vendor/lib64/libmctfengine_stub.so
+vendor/lib64/libmfec.so
+vendor/lib64/libmmcamera_bestats.so
+vendor/lib64/libmmcamera_cac3.so
+vendor/lib64/libmmcamera_faceproc.so
+vendor/lib64/libmmcamera_faceproc2.so
+vendor/lib64/libmmcamera_lscv35.so
+vendor/lib64/libmmcamera_mfnr.so
+vendor/lib64/libmmcamera_mfnr_t4.so
+vendor/lib64/libmmcamera_pdpc.so
+vendor/lib64/libmot_afd.so
+vendor/lib64/libmot_chi_desktop_helper.so
+vendor/lib64/libmot_engine_settings.so
+vendor/lib64/libmpbase.so
+vendor/lib64/libofflinedump.so
+vendor/lib64/libofflinelog.so
+vendor/lib64/libopencv.so
+vendor/lib64/libopestriping.so
+vendor/lib64/libportrait_repair_ppl3_ocl.so
+vendor/lib64/libqll10.so
+vendor/lib64/libqllengine.so
+vendor/lib64/libremosaic_wrapper.so
+vendor/lib64/libswregistrationalgo.so
+vendor/lib64/libtfestriping.so
+vendor/lib64/libvidhance.so
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
+vendor/lib64/vendor.qti.hardware.scve.objecttracker@1.0.so
+vendor/lib64/vendor.qti.hardware.scve.panorama@1.0.so
+
+# Camera - Components
+vendor/lib64/camera/components/com.arcsoft.node.supernightraw.so
+vendor/lib64/camera/components/com.bst.node.hdrdetect.so
+vendor/lib64/camera/components/com.bst.node.mfnr.so
+vendor/lib64/camera/components/com.bst.node.yuvhdr.so
+vendor/lib64/camera/components/com.mot.node.c2d.so
+vendor/lib64/camera/components/com.qti.camx.chiiqutils.so
+vendor/lib64/camera/components/com.qti.eisv2.so
+vendor/lib64/camera/components/com.qti.eisv3.so
+vendor/lib64/camera/components/com.qti.hvx.addconstant.so
+vendor/lib64/camera/components/com.qti.hvx.binning.so
+vendor/lib64/camera/components/com.qti.node.customhwnode.so
+vendor/lib64/camera/components/com.qti.node.depth.so
+vendor/lib64/camera/components/com.qti.node.dewarp.so
+vendor/lib64/camera/components/com.qti.node.dummyrtb.so
+vendor/lib64/camera/components/com.qti.node.dummysat.so
+vendor/lib64/camera/components/com.qti.node.eisv2.so
+vendor/lib64/camera/components/com.qti.node.eisv3.so
+vendor/lib64/camera/components/com.qti.node.fcv.so
+vendor/lib64/camera/components/com.qti.node.formatconversion.so
+vendor/lib64/camera/components/com.qti.node.gpu.so
+vendor/lib64/camera/components/com.qti.node.memcpy.so
+vendor/lib64/camera/components/com.qti.node.ml.so
+vendor/lib64/camera/components/com.qti.node.remosaic.so
+vendor/lib64/camera/components/com.qti.node.stich.so
+vendor/lib64/camera/components/com.qti.node.swaidenoiser.so
+vendor/lib64/camera/components/com.qti.node.swbestats.so
+vendor/lib64/camera/components/com.qti.node.swcac.so
+vendor/lib64/camera/components/com.qti.node.swlsc.so
+vendor/lib64/camera/components/com.qti.node.swmctf.so
+vendor/lib64/camera/components/com.qti.node.swmfnr.so
+vendor/lib64/camera/components/com.qti.node.swpdpc.so
+vendor/lib64/camera/components/com.qti.node.swpreprocess.so
+vendor/lib64/camera/components/com.qti.node.swregistration.so
+vendor/lib64/camera/components/com.qti.stats.aec.so
+vendor/lib64/camera/components/com.qti.stats.aecwrapper.so
+vendor/lib64/camera/components/com.qti.stats.aecxcore.so
+vendor/lib64/camera/components/com.qti.stats.af.so
+vendor/lib64/camera/components/com.qti.stats.afd.so
+vendor/lib64/camera/components/com.qti.stats.afwrapper.so
+vendor/lib64/camera/components/com.qti.stats.asd.so
+vendor/lib64/camera/components/com.qti.stats.awb.so
+vendor/lib64/camera/components/com.qti.stats.awbwrapper.so
+vendor/lib64/camera/components/com.qti.stats.cnndriver.so
+vendor/lib64/camera/components/com.qti.stats.haf.so
+vendor/lib64/camera/components/com.qti.stats.hafoverride.so
+vendor/lib64/camera/components/com.qti.stats.pdlib.so
+vendor/lib64/camera/components/com.qti.stats.pdlibsony.so
+vendor/lib64/camera/components/com.qti.stats.pdlibwrapper.so
+vendor/lib64/camera/components/com.qtistatic.stats.aec.so
+vendor/lib64/camera/components/com.qtistatic.stats.af.so
+vendor/lib64/camera/components/com.qtistatic.stats.awb.so
+vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
+vendor/lib64/camera/components/com.vidhance.node.ica.so
+vendor/lib64/camera/components/com.vidhance.node.processing.so
+vendor/lib64/camera/components/libdepthmapwrapper_secure.so
+
+# Camera - eeprom
+vendor/lib64/camera/com.mot.eeprom.mot_gt24p256c_s5kjns_eeprom.so
+vendor/lib64/camera/com.mot.eeprom.mot_gt24p64b_ov16a1q_eeprom.so
+vendor/lib64/camera/com.mot.eeprom.mot_gt24p64b_s5k3p9_eeprom.so
+vendor/lib64/camera/com.mot.eeprom.mot_sc202acs_otp.so
+
+# Camera - etc
+vendor/etc/camera/anc_detect_model
+vendor/etc/camera/anc_track_model
+vendor/etc/camera/mot_engine_config.bin
+vendor/etc/camera/vidhance.lic
+vendor/etc/camera/vidhance_calibration
+vendor/etc/camera/vidhance_calibration_2rd
+
+# Camera - feature2
+vendor/lib64/com.qti.feature2.anchorsync.so
+vendor/lib64/com.qti.feature2.arcrawpro.so
+vendor/lib64/com.qti.feature2.demux.so
+vendor/lib64/com.qti.feature2.frameselect.so
+vendor/lib64/com.qti.feature2.fusion.so
+vendor/lib64/com.qti.feature2.generic.so
+vendor/lib64/com.qti.feature2.gs.mannar.so
+vendor/lib64/com.qti.feature2.hdr.so
+vendor/lib64/com.qti.feature2.mcreprocrt.so
+vendor/lib64/com.qti.feature2.memcpy.so
+vendor/lib64/com.qti.feature2.mfsr.so
+vendor/lib64/com.qti.feature2.mux.so
+vendor/lib64/com.qti.feature2.rawhdr.so
+vendor/lib64/com.qti.feature2.realtimeserializer.so
+vendor/lib64/com.qti.feature2.rt.so
+vendor/lib64/com.qti.feature2.rtmcx.so
+vendor/lib64/com.qti.feature2.serializer.so
+vendor/lib64/com.qti.feature2.swmf.so
+
+# Camera - Motorola
+vendor/etc/init/motorola.hardware.camera.imgtuner@1.0-service.rc
+vendor/lib64/hw/motorola.hardware.camera.imgtuner@1.0-impl.so;DISABLE_CHECKELF
+vendor/lib64/motorola.hardware.camera.desktop@1.0.so
+vendor/lib64/motorola.hardware.camera.desktop@2.0.so
+vendor/lib64/motorola.hardware.camera.imgtuner@1.0.so;DISABLE_CHECKELF
+
+# Camera - sensor
+vendor/lib64/camera/com.qti.flash.aw36514.so
+vendor/lib64/camera/com.qti.flash.ocp81375.so
+vendor/lib64/camera/com.qti.sensor.mot_ov16a1q.so
+vendor/lib64/camera/com.qti.sensor.mot_s5k3p9.so
+vendor/lib64/camera/com.qti.sensor.mot_s5kjns.so
+vendor/lib64/camera/com.qti.sensor.mot_sc202acs.so
+vendor/lib64/camera/com.qti.sensormodule.mot_fogor_s5kjns_qtech.bin
+vendor/lib64/camera/com.qti.sensormodule.mot_fogor_sc202acs_sunny.bin
+vendor/lib64/camera/com.qti.sensormodule.mot_fogos_ov16a1q_ofilm.bin
+vendor/lib64/camera/com.qti.sensormodule.mot_fogos_s5k3p9_qtech.bin
+
+# Camera - tuned
+vendor/lib64/camera/com.qti.tuned.default.bin
+vendor/lib64/camera/com.qti.tuned.mot_fogo_sc202acs.bin
+vendor/lib64/camera/com.qti.tuned.mot_fogor_s5kjns.bin
+vendor/lib64/camera/com.qti.tuned.mot_fogos_ov16a1q.bin
+vendor/lib64/camera/com.qti.tuned.mot_fogos_s5k3p9.bin
+
+# Camera, Codec2 - stock C2D converter and its GPU blit backend
+vendor/lib64/libC2D2.so
+vendor/lib64/libc2d30_bltlib.so
+vendor/lib64/vendor.qti.hardware.vpp@1.2.so
+
+# Capsense and SAR - from malmo_g W1UOS36H.35-39-8
+vendor/bin/capsense_reset|57005b07e5014667180f9f2e69cbd043ffa94d21
+vendor/firmware/aw963xx_reg_0.bin|8526a65eabc3c713b601fcd7e02ed23ecff35467
+
+# CDSP - from malmo_g W1UOS36H.35-39-8
+vendor/bin/cdsprpcd|5af3fd611f937da04ec33f0e575668e7f39ac7cc
+vendor/etc/init/vendor.qti.cdsprpc-service.rc|36772b70216796e8ef19376d9c6a81ee9ffff549
+vendor/lib64/libcdsp_default_listener.so|90f8305af5b83c4dd0a8ae409f04b903b59733c9
+vendor/lib64/libcdsprpc.so|5fa073438935fe24d1207af90054957f8ce7f914
+vendor/lib64/libmdsprpc.so|d4ce1b68a6d369e90067a48984e0e36848010ca2
+vendor/lib64/libsysmon_cdsp_skel.so|d821845f9eeb10e52a6474737ddc8b1ac540c9ca
+
+# Charger - from malmo_g W1UOS36H.35-39-8
+vendor/bin/charge_only_mode|51ddea836ec92b127c89edb62483e2e6c46702c5
+vendor/bin/hvdcp_opti|7dff02b6d6a86c81466f0b1d33ebbbe993c09e63
+vendor/bin/init.qti.chg_policy.sh|c2fd0910d4870f4835b7e710c1d3a17c55d6d618
+vendor/etc/charger_fw_fstab.qti|2d388210a52705fd8dbb376213801f6a5c384b7b
+vendor/etc/init/vendor.qti.hardware.charger_monitor@1.0-service.rc|29b23be4f604282abf715f86aec9697175a9aaad
 
 # CNE
 vendor/app/CneApp/CneApp.apk;REQUIRED=CneApp.libvndfwk_detect_jni.qti_symlink
 vendor/bin/cnd
+vendor/etc/cne/mwqem.conf
+vendor/etc/cne/profileMwqem.xml
 vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml
 vendor/etc/cne/wqeclient/ATT/ATT_profile2.xml
 vendor/etc/cne/wqeclient/ATT/ATT_profile3.xml
@@ -67,18 +337,11 @@ vendor/etc/cne/wqeclient/VZW/VZW_profile3.xml
 vendor/etc/cne/wqeclient/VZW/VZW_profile4.xml
 vendor/etc/cne/wqeclient/VZW/VZW_profile5.xml
 vendor/etc/cne/wqeclient/VZW/VZW_profile6.xml
-vendor/etc/cne/mwqem.conf
-vendor/etc/cne/profileMwqem.xml
 vendor/etc/default-permissions/com.qualcomm.qti.cne.xml
 vendor/etc/init/cnd.rc
 vendor/lib64/libcne.so
 vendor/lib64/libcneapiclient.so
 vendor/lib64/libcneoplookup.so
-
-# Radio
-vendor/lib64/libcneqmiutils.so
-
-# CNE
 vendor/lib64/libwms.so
 vendor/lib64/libwqe.so
 vendor/lib64/libxml.so
@@ -99,16 +362,102 @@ vendor/lib64/vendor.qti.hardware.data.latency@1.0.so
 vendor/lib64/vendor.qti.hardware.data.lce@1.0.so
 vendor/lib64/vendor.qti.hardware.data.qmi@1.0.so
 vendor/lib64/vendor.qti.hardware.mwqemadapter@1.0.so
-
-# Radio
-vendor/lib64/vendor.qti.hardware.slmadapter@1.0.so
-
-# CNE
 vendor/lib64/vendor.qti.latency@2.0.so
 vendor/lib64/vendor.qti.latency@2.1.so
 
-# Radio
-system/framework/tcmclient.jar
+# Codec2 - from veux_global V13.0.5.0.SKCMIXM
+vendor/etc/media_blair/video_system_specs.json|38fb114eef72ae66968692a66c705cb41a25ccac
+vendor/lib64/libqcodec2_base.so|572d3cb73a570d3ea5848afc38c12323c92e1f90
+vendor/lib64/libqcodec2_basecodec.so|1fb211209653ff071ec54fd7e28ec7325a7044a5
+vendor/lib64/libqcodec2_core.so|bfb1a05b23445ba5e79edd3a2c96618938c09a54|7b36156484e7e57e77c5f0b3967b8f146454dc32
+vendor/lib64/libqcodec2_hooks.so|6ed1eacae31274292869609bd70d630ae383d3dc
+vendor/lib64/libqcodec2_mockfilter.so|426f27cbd979a0224a05ea52565d1d2ac8ee0b0f
+vendor/lib64/libqcodec2_platform.so|9c10b9f6e14283674654c46067c082729a9cdf56
+vendor/lib64/libqcodec2_utils.so|7fdeaa9ca59db5e43b1761d2e6264e758c197c13
+vendor/lib64/libqcodec2_v4l2codec.so|a8f01cd4245cd743f1239b125c524b5d9f24f4af|f4b4a7b82e36d2d6075e22557081df9737a89b7a
+
+# Computer Vision - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/libfastcvdsp_stub.so|a10c4647d7530b92b4cf7a39645f38134f70d433
+vendor/lib64/libfastcvopt.so|5c5b245ff951656bd901fff3a1bc5f96dbd79a3b
+vendor/lib64/libvideoutils.so|337de65f58ce44e61d81aef2e207a09a7929e209
+
+# Configstore - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore@1.0-service|08ffc372236dd3c342ec1761a5dfa911a752e0b0
+vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc|4ede0250585a44b01d351bbc301d7a13cc3d783d
+vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so|daaeb3577f2a9e288ae20c205405165f8c7fb33a
+
+# Connection Security - from malmo_g W1UOS36H.35-39-8
+vendor/bin/qwesd|e629bdc75e9ad00e13d0d486f20f077cac694ce5
+vendor/bin/ssgtzd|b25085c6673273874db0eefa1a4c6db6ffa6956e
+vendor/etc/init/qwesd.rc|e1af363d8301a84db78533e1ef846b061f010de0
+vendor/etc/init/ssgtzd.rc|4dd5c2fd8cdda2b8b49891d2e39c139c7eb0dce1
+vendor/etc/seccomp_policy/qwesd@2.0.policy|769655c4e732d063f61aa789c21c63f35c2f70df
+vendor/etc/ssg/ta_config.json|a603b321ea1d383d46b0ea250a5ceecc19dfa2bb
+vendor/etc/ssg/tz_whitelist.json|8842f37a795bd198a46e5ea18a7e1493e9d0b8b2
+
+# Data - SHS - from malmo_g W1UOS36H.35-39-8
+vendor/bin/shsusrd|b8a3b5ec49395050b1c7bbb61fb1137d9a220fc5
+vendor/etc/init/shsusrd.rc|22ff980a8daaf62fd091485541a4c8c10fdeb4a9
+vendor/lib64/libshsc.so|e9097751e63bf05b2d5e3bee89941b08a7eec9b0
+
+# Diag
+system/lib64/vendor.qti.diaghal-V1-ndk.so:system_ext/lib64/vendor.qti.diaghal-V1-ndk.so
+
+# Diag - from malmo_g W1UOS36H.35-39-8
+system_ext/lib64/libdiag_system.so|7edbca96d7a562a27a1a53bc83e9fbc91d9b1390
+system_ext/lib64/vendor.qti.diaghal@1.0.so|4e8e3609e100630d561822b62b1e7fd6ddc465ba
+vendor/bin/diag-router|d7311360ccf7ae14984ced6b9a8cccf7d0ee42cc
+vendor/etc/init/vendor.qti.diag_userdebug.rc|4de7a4e00994ea7a86fa8abd4934feddc384cf31
+vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml|cd7745bb829bc9bfb8a23ba779c796384e9b3835
+vendor/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_vendor|a268a05ba78f8f16c4c0f13d6de59d11cb9581df
+
+# Display (SVI Config)
+vendor/etc/SVIConfig.xml
+
+# Display calibration data
+vendor/etc/qdcm_calib_data_mipi_mot_vid_tm_icnl9916c_hdp_652_120.xml
+vendor/etc/qdcm_calib_data_mipi_mot_vid_txd_ili9883c_hdp_652_120.xml
+
+# Display HDR - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/libhdr_stub.so|7dc1d54dc6bf4421a655ab1990507e687b832dc0
+vendor/lib64/libhdr_tm.so|586c8c103125c843ae0c3a1e6fee36de50d795be
+
+# Display HWC - from malmo_g W1UOS36H.35-39-8
+vendor/bin/qdcmss|69a37106bc536c39824329a0d94314ef7d400229
+vendor/etc/init/qdcmss.rc|53d78d686678c4f923a9ec4ace7d4d3575b13788
+vendor/lib64/libcolor-default.so|747474b28646d835c4ba802714b5f26caa42b547
+vendor/lib64/libdigital-dimming.so|5afb125a7841b8492af882cc0897d83f65ba66ce
+vendor/lib64/libdpps.so|73af592945b5d380c686b5fff6df10cde46c619e
+vendor/lib64/libmemutils.so|0837f29c68973b60e119328e0e277aa0b6c10a99
+vendor/lib64/libqdcm-algo.so|ea035689807925fe3c68088ae2bb446e5a3fe69d
+vendor/lib64/libqdcm-json-mode-parser.so|b5f62bec0d11055cb628bf16a7c86f2519b1251f
+vendor/lib64/libqdcm-mode-parser.so|9b50d644ebbb2ba5e8f44483fe19a1fd10e3a0b4
+vendor/lib64/libsnapdragoncolor-manager.so|cbd6c5a8115053c1fb593cf73de6f5afcae5ff42
+vendor/lib64/libsnapdragoncolor-qdcm.so|4f4b52270b691d3167cd8285253f101b8d96336c
+
+# Display Postprocessing - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/vendor.qti.hardware.display.color-service|b4d079b3b5c13fb67d4fcfa09de2223692042144
+vendor/etc/init/vendor.qti.hardware.display.color-service.rc|3184edb3f185e2a9e42bf610200ebac1f4e87d8f
+vendor/lib64/libdisp-aba.so|b30c80bbf4958df770da2fcc1f9622f8cd741672
+vendor/lib64/vendor.display.postproc@1.0.so|322a96f1a659d178b8a66a128715ad692efd6a19
+
+# Display SDM - from malmo_g W1UOS36H.35-39-8
+vendor/etc/display/DPU10__.xml|0f19bb3e57483d45a603e13b0211ea3e2cac6a1b
+vendor/etc/display/DPU660.xml|016988194b0f114d81988645e6b5d8417d0646ea
+vendor/etc/display/DPU9__.xml|691b8c27d488efb486520ecda6a7b52c1d4fa582
+vendor/lib64/libdisplayqos.so|e5134ca1d59520f7210a87a505aab75f4f3b0b90
+vendor/lib64/libdisplayskuutils.so|8913d061796540847c0ef09fc4e544c01db8c195
+vendor/lib64/libintervmipc.so|ba145144a349e348457d26b7e6d95ea10e1ba2bc
+vendor/lib64/libqrtrclient.so|9b2cc4e0178e0899a479b83ef0b2125ee550f5e3
+vendor/lib64/libqseed3.so|c57659ce4da3e78e12e7ae03e4ce568ab8b10823
+vendor/lib64/librcmask.so|96914fca17c55081e62230d3b219c95786699417
+vendor/lib64/libsdm-color.so|084e090e8cd54f43f1f6553e5e60085d91d78b6f
+vendor/lib64/libsdm-colormgr-algo.so|d9fd391e6bce04279ecc33144dcb26f935626679
+vendor/lib64/libsdm-disp-vndapis.so|6b97093d8ff45e30f4fa8b560b1fe09aee4fb3e6
+vendor/lib64/libsdmextension.so|f2f83f282c1762981f1fa3095d3155bd332c2199
+vendor/lib64/libtestutils.so|6c2e52e3d9dd0224c6b32d88155024dc03f012b0
+vendor/lib64/libtinyxml2_1.so|4356c08c567241bb849bf8429ec8dc5f6ebb72b9
+vendor/lib64/libvmfilexfer.so|d803005a51f9946beb9043aba45173b0648f87f4
 
 # DPM
 system_ext/bin/dpmd;DISABLE_CHECKELF
@@ -128,25 +477,452 @@ vendor/etc/init/dpmQmiMgr.rc
 vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so;MODULE_SUFFIX=_vendor
 vendor/lib64/libdpmqmihal.so
 
+# DRM - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service|a3dd4c78b1900db06eaf4a7ffdcc8a58094f3b9d
+vendor/bin/qseecomd|738a50bb91720999504687a36b1ea20b7d311d02
+vendor/etc/gpfspath_oem_config.xml|7aeade35b0bbe27530f6aca8c1ed5192a7acf59d
+vendor/etc/init/qseecomd.rc|2e9881d40839e6ec2e355a807b2a9b07b4c44793
+vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc|62999151efe98f6add66e748c8d5558994cef1b8
+vendor/etc/vintf/manifest/vendor.qti.hardware.qseecom@1.0-service.xml|eff731a409041af2a86a14762fd9376f3846a1b0
+vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so|e64cce8d2f3c8f3858b61321381e26023584baae
+vendor/lib64/libbase64.so|4a44e24d7a074e1b54bc451be68174807dd100c1
+vendor/lib64/libcpion.so|345e2582b007a37ec80f437e4b1342f807ae6fba
+vendor/lib64/libdrmfs.so|cda97a2bb258340f9714780a4d7efd00086373ea
+vendor/lib64/libdrmtime.so|13621e297748397361e6fc540cc6a6f683fc4588
+vendor/lib64/libdrmutils.so|5619ec165da6aa4eca26a60b4b4b3380fca49794
+vendor/lib64/libGPQTEEC_vendor.so|7ec1db9f34d9b8175927731cb86943a64a47613c
+vendor/lib64/libGPreqcancel.so|d4de78d568cb95b6c0bde4d31a26d79ac250a038
+vendor/lib64/libgpt.so|07653929008a1b1072b947169586f80301437ea8
+vendor/lib64/libops.so|d07236874a04b998148683244af54b1cfc5716fc
+vendor/lib64/libqisl.so|4f83a16b7a5cb8e21a55df8db97730634917a6d2
+vendor/lib64/libQSEEComAPI.so|2b0e08bcea69ae23b4c966f1114b9eb5408aca52
+vendor/lib64/librpmb.so|179ff79f7888a120b3201036ebe7b227839c40cc
+vendor/lib64/libspl.so|709d21794bd6995569c553c61571c99b177beecf
+vendor/lib64/libssd.so|3801ad1a0b48d8ec3ca02a83c2dae5647629a7c4
+vendor/lib64/libtzdrmgenprov.so|b69f78a19d2b6407596ad34aa670265d20dc14bf
+vendor/lib64/vendor.qti.hardware.qseecom-V1-ndk.so|a04afecd28546fe17547a54d05ab82093e770c6b
+vendor/lib64/vendor.qti.hardware.qseecom@1.0.so|eb3889accd9931d969b9dfd31c0732fbe36d47b7
+
+# DRM-HDCP - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/libhdcpsrm.so|bde4e4c8090ce4d161c6bc937327c4cbb8ac8e08
+vendor/lib64/libmm-hdcpmgr.so|ec8a30d3e29129bf81c7bbcb92e6f288f1b56e71
+
+# DSP - from malmo_g W1UOS36H.35-39-8
+vendor/bin/dspservice|6f57022831f5e334839ddc17d7048b567132ac68
+vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc|fbf2bb38ca6bdddf98c7123da9e1f263a4eec55f
+vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy|cacb134fab84cb55f607fcff11b80481e2a8114d
+vendor/lib/rfsa/adsp/libvetx.so|9ee3889c5a9e65d94dcee301d7fd7f76cf8bf9fc
+vendor/lib64/rfs/dsp/libdspCV_skel.so|6380e1b81a4b27e57dfecf11ac6dff7ae2291627
+vendor/lib64/rfs/dsp/libfastcvadsp.so|fd994a66fa2bb272fdf32f68e47ea8f4b88e7cea
+vendor/lib64/rfs/dsp/libfastcvdsp_skel.so|116257a47f17dedef0a7249a61bec11c4f07c0b5
+vendor/lib64/vendor.qti.hardware.dsp@1.0.so|1173f1e94824f17fd2f7e3a4685a46df6aec16b9
+
+# Euicc
+product/app/EuiccPartnerApp/EuiccPartnerApp.apk
+product/etc/permissions/privapp-permissions-com.google.android.euicc.xml
+product/priv-app/EuiccGoogle/EuiccGoogle.apk
+
+# FastRPC host services - from malmo_g W1UOS36H.35-39-8
+vendor/bin/adsprpcd|8ad54bf90974852751f00cc31e49b09ee045182a
+vendor/bin/loadalgo|ce7d9aa001268d532d7f579b6e1eb09b247bcfd2
+vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc|8f0eb84d3eb5fc0f683ef7b975b75044d56f513e
+vendor/lib64/libadsp_default_listener.so|c83855522cded0379e2211d5721c52e04054bde7
+vendor/lib64/libadsprpc.so|473db8582b867505646b803f8411fffb555d8c6d
+vendor/lib64/libloadalgo_stub.so|a3a7eea8a3bde2c000bb6539c9d7f7fb9fa7a48d
+
+# Fingerprint (fpc)
+vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-fpc
+vendor/bin/hw/fpc_ident:vendor/bin/fpc_ident
+vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-fpc2.rc
+vendor/lib64/com.fingerprints.extension@1.0.so
+vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so
+
+# Fingerprint (goodix)
+vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-goodixservice
+vendor/bin/hw/goodix_ident:vendor/bin/goodix_ident
+vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-goodixservice.rc
+vendor/firmware/tm_goodix_cfg_group.bin
+vendor/lib64/hw/fingerprint.goodix.default.so
+vendor/lib64/libgf_ca.so
+vendor/lib64/libgf_hal.so
+vendor/lib64/libgoodixhwfingerprint.so
+vendor/lib64/vendor.goodix.hardware.biometrics.fingerprint@3.0.so
+
+# FM - from malmo_g W1UOS36H.35-39-8
+vendor/etc/init.qti.fm.sh|0ac820dd85ebdf5fa73b5e971f6787ff35ceb65d
+vendor/etc/init/init.qti.fm.rc|4f5459058debbea76991e69f8522126f6655fd3b
+vendor/lib64/hw/vendor.qti.hardware.fm@1.0-impl.so|723fd89ca9b2034843cc92aca989856a862dd35a
+vendor/lib64/vendor.qti.hardware.fm@1.0.so|3db8a43d82f0c1abdb82d99c06ebdc771fc0ba99
+
+# Gatekeeper - stock, must match the gatekeeper TA in the stock TZ
+vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
+vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
+vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
+
+# GNSS - from malmo_g W1UOS36H.35-39-8
+vendor/bin/edgnss-daemon|95aa1e84c35d366a7baaefc1e691b35a280ee291
+vendor/bin/engine-service|33557620358c0c3672bef5241da1c09e5fa3c064
+vendor/bin/hw/android.hardware.gnss-aidl-service-qti|b1332dff91792f4d786d7634808cf05528387556
+vendor/bin/loc_launcher|0b495a60aed74c206df2048cd78c0c34c13793e5
+vendor/bin/lowi-server|c60a4bebe532fba3fbb93e08481aa975edb26c1f
+vendor/bin/mlid|5d787fb2a4edc6392b37e1b634bdb2ebeb507571
+vendor/bin/xtra-daemon|f41adea1abc6a67dc5e4a6e323d5401959250daf
+vendor/bin/xtwifi-client|4cf183b7789a04900cce39fecff86f608d6e78d2
+vendor/etc/apdr.conf|7b7e8466167e7ac3b6b32c6a4a44f197ee8da9d0
+vendor/etc/batching.conf|2cf9066e8477cf71add51969508eaa9bf0815108
+vendor/etc/gps.conf|2d7e4701006ee97c7a4047482664f36d6bb8c1b3
+vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc|a6e2521aa94a0a479aa6e4a9b3af072b05ce97dd
+vendor/etc/init/loc-launcher.rc|b1422d7deab218570019887dcac97d175f401cea
+vendor/etc/izat.conf|8f989aa3d271f73b329ad3b189c637e5315f3580
+vendor/etc/lowi.conf|2045e83483849a124e5fef052b59190f1b784df0
+vendor/etc/sap.conf|8a9130e250dbf39f1db455d4f0af978be9cc53bd
+vendor/etc/seccomp_policy/gnss@2.0-base.policy|3685a63d25f3795d257218a83816f918d942ab8d
+vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy|cce2d2f12e9fcbe21483c71a3f15ea47b5022204
+vendor/etc/seccomp_policy/gnss@2.0-qsap-location.policy|b3241575cf5224851c43eb83dba0ecdba6609ea0
+vendor/etc/seccomp_policy/gnss@2.0-xtra-daemon.policy|8c62a54f3a176fc6e222dbc03e6161a5669c3eac
+vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy|327e20d9f7b854b8fbe3e704509de38114f5a816
+vendor/etc/vintf/manifest/android.hardware.gnss-aidl-service-qti.xml|2186f96e82ad57b9ddcf8dd77339961f382ff9f7
+vendor/etc/vintf/manifest/vendor.qti.gnss-service.xml|1d91154cd364cf0616400edb8dda94e4e4f975cd
+vendor/etc/xtwifi.conf|ac2189707c0016c31846ccec73e8857d7f566605
+vendor/lib64/hw/android.hardware.gnss-aidl-impl-qti.so|5b26e0428677740c38a98bb4f813c532bc89e1e4
+vendor/lib64/libbatching.so|d37d4648d4a4cc03baf039f321f1f10bf9dc921a
+vendor/lib64/libcdfw.so|d682029e6aee07acd535c2e602d0468d402e4314
+vendor/lib64/libcdfw_remote_api.so|67771b01b3dd199a8daf4d9d57cab1a9107362ca
+vendor/lib64/libdataitems.so|9493604ba63d07395c960a016d53c54bef981d28
+vendor/lib64/libengineplugin.so|1fc53a96c4dd78d62d3153ccc0171740d8b7f6b2
+vendor/lib64/libgdtap.so|94013148f3a0d522fbb120eda7c64850b1e8ffb7
+vendor/lib64/libgeofencing.so|8a49dcac207d4290e36f07485e729aa97c14eb7d
+vendor/lib64/libgnss.so|dd171c185e08056485072693d64cc97d9e438556
+vendor/lib64/libgnsspps.so|a9e70008bd8ab7e0c56e6b40b2816038889bd584
+vendor/lib64/libgps.utils.so|13e96abb4e2c3e22297cb020e73086a068bb3493
+vendor/lib64/libizat_client_api.so|d3766acc88db7ded7ba88441e87ff2f17dda199f
+vendor/lib64/libizat_core.so|fe088df3e40c046714edf7db275157146dd5a047
+vendor/lib64/liblbs_core.so|ffc7c9b3cf20ed14d2d4f2ab28fbd6e526692e9c
+vendor/lib64/libloc_api_v02.so|eb1dc0603688784f27226ad4c10f21e95a60b3d9
+vendor/lib64/libloc_api_wds.so|205b9505f557b91b7f098aff02fad3fd7bb55eb8
+vendor/lib64/libloc_base_util.so|99552afc35fe253ad258890ccaa2b774237d97fd
+vendor/lib64/libloc_core.so|a68ce2d33baaf68b6ee6fcb3ac16b7cd1150dbc4
+vendor/lib64/libloc_eng_hub.so|5b9ee37c3d5ba820397d6b13cc71a1fa8fca35e5
+vendor/lib64/libloc_mq_client.so|1415b45d3bc89364ec4a217e14e947818c457b90
+vendor/lib64/libloc_qwes_iface.so|71f73ca1a7590ab860a6ec8adfe84763d6de8757
+vendor/lib64/libloc_socket.so|6eef3a7f3780c3c2664e47a6f9e3d15a38057f6e
+vendor/lib64/libloc_util.so|838685ed22498d7e1a5f51860a0e3279d3e2de1a
+vendor/lib64/liblocation_api.so|95a528b0988f4fe0a355e1ece722b0f274b255ce
+vendor/lib64/liblocation_api_msg.so|8f7d57f5d3a917ea260a37fb4bf2461a5ee2182c
+vendor/lib64/liblocation_client_api.so|e1fc4b6223d6b945f9785268465d23235fcff4bb
+vendor/lib64/liblocation_integration_api.so|007412f933d3aaa2f3eb9866ffe262917299bb3e
+vendor/lib64/liblocationservice.so|3f444ac2a59a3f089525515a7b7179e7e29210e6
+vendor/lib64/liblocationservice_glue.so|4360aae5bd3d7c007d9a91b6810554d58ab88123
+vendor/lib64/liblocdiagiface.so|b7e94e01a1455c1a905e0441a7d1e4bb3240e19c
+vendor/lib64/liblowi_client.so|4a1174da24cb6b7ea306a1a5ad9bab512ecb9d45
+vendor/lib64/liblowi_common.so|a9f36aaf52604adc74e6d8266a7df631c81a613c
+vendor/lib64/liblowi_wifihal.so|3c80d8a362d890d4126500d191c41972e1dd4386
+vendor/lib64/libmapdata_api.so|c3ab638e419fa8ec306a8e0fac0eff70e0bfa8e4
+vendor/lib64/libpal_net_if.so|5606567cc8cff92d733f719b12dc1c9871f9a2ae
+vendor/lib64/libsynergy_loc_api.so|6317d6033ed9980072bdbe4507ae6114ea6af997
+vendor/lib64/libsys_info_cache.so|cb0f81e027c8645b466e897609881edccdc665c6
+vendor/lib64/libwifiobserver.so|867b6b147608e2f71664d8299bc2169b4a1fae09
+vendor/lib64/libxtadapter.so|6b2141c01390c490716fb5018df7575d9eb9b298
+vendor/lib64/vendor.qti.gnss-service.so|cc2c29e8e1c1570a22603c643e11808876c8623e
+vendor/lib64/vendor.qti.gnss-V5-ndk.so|f3f4fa562bd873efa1f984ec2e9bc8ddcf76c1ea
+
+# Graphics Adreno - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/egl/eglSubDriverAndroid.so|2ff7cc08c065ed6bb5aaa27eb74a23d8d06b45d0
+vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|c8cef50362b043dec4e3188c792bcf038f1386e1
+vendor/lib64/egl/libGLESv1_CM_adreno.so|da3fa15c91b0125493aee04f2e01e317e4d497ae
+vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|78df4648dc8a1c950a15de4ef1ab2879ad635e6e
+vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|89fb6ac2959c08d3c96f82596bbe0d4d8c4d34ef
+vendor/lib64/egl/libq3dtools_esx.so|7040b0cfb7729703c1ee0117d9d207ccb1334af0
+vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so|8943badd0acca1a4e2127a5304df03f4805492cc
+vendor/lib64/libadreno_app_profiles.so|d2e83a9bc5ed857169c4847556016953b171afdc
+vendor/lib64/libadreno_utils.so|898a76009b55c19f8ea1d0b3d172d0f4fbe41659
+vendor/lib64/libCB.so|95a32dbb91cc646e2f7e9b27b5954c2e6810c898
+vendor/lib64/libgsl.so|376d7bf4fad30512b60d1eaa0c4a25a6921e4c51
+vendor/lib64/libkernelmanager.so|fadc8d27fc029686d46f9d73fe7fed6f66307274
+vendor/lib64/libllvm-glnext.so|24233f82fa587f1ad821c07beefde483716341c4
+vendor/lib64/libllvm-qcom.so|8cbf8395b855d130dee91d8ac085fa1c5f14c045
+vendor/lib64/libllvm-qgl.so|5196729ec6056798b96f0266fbbc0747486c70a2
+vendor/lib64/libOpenCL.so|29fbdea43d84c6ee0cde29feaf2af8535e3ca2e3
+vendor/lib64/libOpenCL_adreno.so|ea08d0843179482ed3a83ee464df5b2929ee0f76
+
+# Graphics Adreno firmware - stock
+modem/image/a615_zap.b00:vendor/firmware/a615_zap.b00
+modem/image/a615_zap.b01:vendor/firmware/a615_zap.b01
+modem/image/a615_zap.b02:vendor/firmware/a615_zap.b02
+modem/image/a615_zap.mdt:vendor/firmware/a615_zap.mdt
+vendor/firmware/a619_gmu.bin
+vendor/firmware/a630_sqe.fw
+vendor/firmware/a660_gmu.bin
+vendor/firmware/a660_sqe.fw
+vendor/firmware/a660_zap.b00
+vendor/firmware/a660_zap.b01
+vendor/firmware/a660_zap.b02
+vendor/firmware/a660_zap.elf
+vendor/firmware/a660_zap.mdt
+vendor/gpu/kbc/sequence_manifest.bin
+vendor/gpu/kbc/unified_kbcs_32.bin
+vendor/gpu/kbc/unified_kbcs_64.bin
+vendor/gpu/kbc/unified_ksqs.bin
+
+# Graphics Vulkan - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/hw/vulkan.adreno.so|5c82534a2b9268d7d159a1d166d38fbff5bcf4d9
+
+# Hardware SKU mapping
+vendor/etc/vhw.xml
+
+# Identity - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/android.hardware.identity-service-qti|6eaa9ae87a85298e07dffeb4e69a6351f366b318
+vendor/etc/init/android.hardware.identity-service-qti.rc|d60dadc0e2dea6be10133aaa63bccb553a888f8b
+vendor/etc/vintf/manifest/manifest_identity_credential.xml|fa281e3e635a424648bb7ab4aac12929246866c1
+vendor/lib64/libqtiidentitycredential.so|a6e549d48bb507b9969d7bd05e5accf3aabb628a
+
+# Init - from malmo_g W1UOS36H.35-39-8
+vendor/etc/init/hw/init.qti.ufs.rc|95eae15b3e1def85866edfe617f1ea737dbbbafd
+
+# Init and boot scripts - from malmo_g W1UOS36H.35-39-8
+vendor/bin/init.class_main.sh|8ee7894991a6ecd8f8a643db802fc80cd5638030
+vendor/bin/init.crda.sh|22aa2f5bf92e6574bee4f9ac8986caf358f84276
+vendor/bin/init.gbmods.sh|c3bce6e2aa6552b325569f6cbcec9a9251d4cb49
+vendor/bin/init.mmi.block_perm.sh|b0c14d7d4720019cbfdf38757243ff2c4c92f965
+vendor/bin/init.mmi.boot.sh|2fe822c43001b092c5ddeae8a6b5ead22b0556e6
+vendor/bin/init.mmi.cap.sh|e6a021b25927ec435616bcfea7ff8b9eb5b66103
+vendor/bin/init.mmi.display.sh|df6515e4a4f3e2ac1f683c74126e458b3cbe26ac
+vendor/bin/init.mmi.mdlog-getlogs.sh|da5afbc131f43d2b3b7c5730047233625cb4a743
+vendor/bin/init.mmi.modem-rfs.sh|f764534d0d261084402479de805f19c8fac7eda2
+vendor/bin/init.mmi.modules.sh|82f53cc73099ab05a0deaff6fc37fb74b2e54d3d
+vendor/bin/init.mmi.shutdown.sh|51dd35824d4dd4429240655710fbbaecae937f43
+vendor/bin/init.mmi.touch.sh|1b3b3815d9a332176f6161cdaafe70ec33a9a0ba
+vendor/bin/init.mmi.usb.sh|004e0cacaa95667777c78b8a8b42a415d6e9fc3f
+vendor/bin/init.mmi.wlan-getlogs.sh|ee655937b79b217ef490b339a45b98ee9151246d
+vendor/bin/init.oem.hw.sh|f7344727287b39a44fe837d54f33a8b49f18ae65
+vendor/bin/init.qcom.class_core.sh|543cc97ccf4ba1ae04e2ce85f2afc24fe1b79e1f
+vendor/bin/init.qcom.coex.sh|c61fd5f9a76284cdf21e496e5bb801aae0230d68
+vendor/bin/init.qcom.early_boot.sh|feffab5aa0623d6b70bec61969969994d202032c
+vendor/bin/init.qcom.efs.sync.sh|9f37b12215a18fc2fd8b4cbdded24f4d83fc3b70
+vendor/bin/init.qcom.post_boot.sh|156699bb6a75ac46a06d5e79674e335c389e456e
+vendor/bin/init.qcom.sdio.sh|3da734396761807eef7334b335b5d8f855920e89
+vendor/bin/init.qcom.sh|226c184c58eacc7789ab9f7a9d4964efc6692f25
+vendor/bin/init.qti.kernel.debug-blair.sh|59bce74458103f5dd4c30b06aa1e64c1c9b0be62
+vendor/bin/init.qti.kernel.debug-holi.sh|130571929e97f15290ad59ef135a5d92a20f1c3a
+vendor/bin/init.qti.kernel.debug.sh|ea770030d5b5d3ec3508d682686bd69d5349c78e
+vendor/bin/init.qti.kernel.early_debug-blair.sh|6e965366a30952acc651205264d734205513569d
+vendor/bin/init.qti.kernel.early_debug-holi.sh|6e965366a30952acc651205264d734205513569d
+vendor/bin/init.qti.kernel.early_debug.sh|d42aeaf29755c607d5136ed105009e63c73b6e6e
+vendor/bin/vendor_modprobe.sh|2481fd240f2efa62c502aa4128a5e5395d053ba8
+vendor/etc/init/hw/init.mmi.charge_only.rc|7ed10d4f3a5b69ed0414da2b77e4f028c9f058f9
+vendor/etc/init/hw/init.mmi.debug.rc|5e0356da3c427420257cfce38ff43af7ee3e01d2
+vendor/etc/init/hw/init.mmi.diag.rc|adc83b19e793491b1c6ea0fd8b46cd9f32e592fc
+vendor/etc/init/hw/init.mmi.diag_mdlog.rc|62c058bb6a793651320475c52a329093710c7681
+vendor/etc/init/hw/init.mmi.wlan.rc|09e9968f1e3d7cf4d426cd6828836f06d60108d0
+vendor/etc/init/hw/init.qcom.factory.rc|96ce185b1e75dbe665f72a14dc43e844a803e38a
+vendor/etc/init/hw/init.qti.kernel.rc|78ae379ce14462c43206dcc0f99ee2a68fa43a7a
+
+# IPA Firmware - from malmo_g W1UOS36H.35-39-8
+vendor/etc/init/ipa_fws.rc|f1826b81077f51470c97781823f109f12361ac8b
+
+# Kernel - from malmo_g W1UOS36H.35-39-8
+vendor/bin/init.kernel.post_boot-blair.sh|73cb90921394bc9c7a813c5ba1f8545b42a173d1
+vendor/bin/init.kernel.post_boot-holi.sh|007b71cbea77786dafb3cf3c630363252b95ce8b
+vendor/bin/init.kernel.post_boot.sh|0351cc84ec051b489e17cbc4fad438bcfd24c79e
+vendor/bin/init.qti.kernel.sh|64a869169d7953f846fb416d43f0b4f4b13959d7
+vendor/bin/init.qti.write.sh|23980bc0722eea97111cc1fe63ec17eeb1d978df
+vendor/bin/system_dlkm_modprobe.sh|318f29b769517ac17b6e76bc69877ab98ae29581
+
+# Keymaster - stock, must match the Keymaster 4 TA in the stock TZ
+vendor/bin/hw/android.hardware.keymaster@4.1-service-qti
+vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc
+vendor/lib64/libkeymasterdeviceutils.so
+vendor/lib64/libkeymasterprovision.so
+vendor/lib64/libkeymasterutils.so
+vendor/lib64/libqtikeymaster4.so
+
+# Media - from malmo_g W1UOS36H.35-39-8
+system_ext/lib64/libmmosal.so|758415a049b0cce2f41d9f8b33e8f7da441972d4
+system_ext/lib64/libmmparser_lite.so|ef94ae07ad3a8484540a55d6aad9dd7b3bd4b060
+vendor/bin/hw/vendor.qti.media.c2@1.0-service|0b2530b083ad67d077a4175fb47528f00479a443
+vendor/etc/init/vendor.qti.media.c2@1.0-service.rc|542d2ae2a92ee21dbb63716ff49392e8e6e433f4
+vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy|1bd2621778d771207bdb1ad5ae902966fe3de683
+vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy|4cb2e9888dfe003a90add489200e9e00526cbba5
+vendor/lib64/libAlacSwDec.so|b1383daf07959ccbf44e7324b1582cf14ddb3346
+vendor/lib64/libApeSwDec.so|a4cb3a39df27f9eb00ebb463c608c0769a614def
+vendor/lib64/libdsd2pcm.so|59018366b7027a049691d2bd3e777aef839afa3d
+vendor/lib64/libEvrcSwCodec.so|07dbc964f2e0f2443d8168a5af941f5ec2909ea2
+vendor/lib64/libFlacSwDec.so|47101211e65ce0f4b92fc6b4ef2b8c056991cad7
+vendor/lib64/libQcelp13SwCodec.so|8ccd98f62b9b6364f3077ae5a66602d9757fc04f
+vendor/lib64/libvideotxr.so|b188d7f610799e6942cca8e1d309b356562fd909
+vendor/lib64/qti.video.utils.videobufferlayout.so|ac30c9fdaf628846a45a08e26f21f2aec1ad0f66
+
+# Media Configs - from malmo_g W1UOS36H.35-39-8
+vendor/bin/init.qti.media.sh|90632fccc25243bffa54334abd3a7d4c16ccad51
+vendor/etc/init/init.qti.media.rc|ef1332dce782443ffbd36b28c8349611535c6d5a
+vendor/etc/media_codecs_performance_blair.xml|755e5240e1ea24601b678687a675c07621edfe6f
+vendor/etc/media_profiles_blair.xml|ea136467ac7eca4f3660eb38bcc929526ddd62a4
+
+# Media Configs - from malmo_g W1UOS36H.35-39-8 / veux_global V13.0.5.0.SKCMIXM
+vendor/etc/media_codecs_blair.xml|88e0978ce3b82bd74a752596a1439766d4af9fd6|4a4ee052f3d6208bb01d1a3f6dab116548a5e9de
+
+# Mink-Lowi Interface daemon
+vendor/lib64/libminksocket.so
+
+# Misc - from malmo_g W1UOS36H.35-39-8
+vendor/bin/qconfigfunctest|77e89d4a665a42cd28000da4820f224c4c371283
+vendor/etc/microphone_characteristics.xml|6ab94c56a2cd97dd1e5ef83a3ddf204fb134b43b
+
+# Motorola boot logging
+vendor/bin/mbm_spy
+
+# Native Public Libraries - from malmo_g W1UOS36H.35-39-8
+vendor/etc/public.libraries.txt|54d02a379aed06464c88044ab3901bf06a479b27
+
+# NFC
+vendor/etc/libnfc-mtp-SN100-UICC.conf
+vendor/etc/libnfc-mtp-SN100.conf
+vendor/etc/libnfc-mtp-SN100_38_4MHZ.conf
+vendor/etc/libnfc-nxp-pnscr.conf
+vendor/etc/libnfc-PN557.conf
+vendor/etc/libnfc-qrd-SN100.conf
+vendor/etc/libnfc-qrd-SN100_38_4MHZ.conf
+vendor/etc/libnfc-sec-nci.conf
+vendor/etc/libnfc-sec-vendor.conf
+vendor/etc/libnfc-SN220-UICC.conf
+vendor/etc/libnfc-SN220.conf
+vendor/etc/nfc_calibration.txt
+vendor/etc/sec_s3nrn4v_hwreg.bin
+vendor/etc/sec_s3nrn4v_swreg.bin
+vendor/firmware/sec_s3nrn4v_firmware.bin
+
+# OEM - from malmo_g W1UOS36H.35-39-8
+vendor/bin/motobox;SYMLINK=vendor/bin/expat|1555583459f2af1dbd8c4eafda9e4888e94116e7
+
+# PASR / SSR - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/vendor.qti.memory.pasrmanager-V1-ndk.so|9ca70b6d02e832c00ffdb00d9729fa63780eaf2c
+vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so|9f6c9fc8a5989fb9a3dd702da90f637e5f3e8979
+vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so|289fa83a4247853b917723cbe9e1451db1d97003
+
+# PD - from malmo_g W1UOS36H.35-39-8
+vendor/bin/pd-mapper|5fdecff105b9247f78dbcd6e173e5ff673b30b8d
+vendor/lib64/libpdmapper.so|c09b6a887a4c917a31265c7f6e485d941b5f85d2
+vendor/lib64/libpdnotifier.so|3dd2791b02c232bd421eaad05ffcdd91646ee518
+
+# Peripheral manager - from malmo_g W1UOS36H.35-39-8
+vendor/bin/pm-proxy|4b3c42438c5d013e98fbc174ada43b84f89cc650
+vendor/bin/pm-service|10f4471b57b47dfd68ffdb42cf2534a78bac360c
+vendor/lib64/libperipheral_client.so|ff39862381bbd1b97ed8b626a5ea5de97aaf5e8e
+
+# Power-off Alarm - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/vendor.qti.hardware.alarm-service|87f158aba8ebd0a631f85db2b18c7c09f494620f
+vendor/bin/power_off_alarm|814ba049ec9a7443abe7c34debb244facd3b813c
+vendor/etc/init/vendor.qti.hardware.alarm-service.rc|9cec6923bbbb67e177b3cc0bfaf5eff0897a8143
+vendor/etc/vintf/manifest/vendor.qti.hardware.alarm.xml|c7ddb84a65259e6cbe7502b071721aa3cafba04e
+vendor/lib64/hw/vendor.qti.hardware.alarm-impl.so|8b311b33b7b5b72ed79d6a6d41ed7617714fc9bb
+vendor/lib64/vendor.qti.hardware.alarm-V1-ndk.so|6505736e95af8c90d5b67aae59af680580b9725c
+
+# QCC - from malmo_g W1UOS36H.35-39-8
+vendor/bin/qcc-vendor|73de61abcfa76f51f173ed1465761aa27b4f096f
+vendor/etc/init/init.qccvendor.rc|4eca90c441703c63c30b853f57c85d7a2411920d
+vendor/etc/vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml|15e7d67fdb4ba7783e36bcbc081a3563053e8a0c
+vendor/lib64/libqcc_file_agent.so|6c8d080903ddb9704ccd7bf2bf933e9c5d046fcc
+vendor/lib64/libqcc_sdk.so|ef02afa6e01a7785bd49f8fbe309171e3c6a708a
+vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so|e9c1946b571a1731bc80ac796ed74e171a1facb6
+vendor/lib64/vendor.qti.hardware.qccsyshal@1.1.so|86ca24f17f5912347b0a74290bbf4da4a885dad6
+vendor/lib64/vendor.qti.hardware.qccsyshal@1.2.so|77569e006ad5cbde9e7deb4a40f84c78e3b25db5
+vendor/lib64/vendor.qti.qccvndhal_aidl-halimpl.so|874e3fa04c446ab8135029552e92f0588e1493eb
+vendor/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so|a8d87c2d86c3857d1147a8b4993aa8aec1640221
+
+# QCOM System Daemon - from malmo_g W1UOS36H.35-39-8
+vendor/etc/seccomp_policy/qti-systemd.policy|40bf52fb50a94eb8325beefe1927d9ba155fb02a
+vendor/lib64/libsubsystem_control.so|ef38c40d1c5cc69332b293217380f32b139f922c
+
+# QCV - from malmo_g W1UOS36H.35-39-8
+vendor/bin/init.qti.qcv.sh|f9dd6316e5ca0b2a2e38161e78f60cf0d5d964ee
+vendor/etc/init/init.qti.qcv.rc|4c793bb2c95a0ee0b7972b3427972afda3953070
+
+# QESDK - from malmo_g W1UOS36H.35-39-8
+system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml|1b3bf2fb72ce90013573f88a61eb07003bda38f1
+system_ext/lib64/libqesdk_ndk_platform.qti.so|4b27658f520c66c80c1ab289c3b13a9f4e6e0dec
+system_ext/lib64/vendor.qti.qesdhalaidl-V2-ndk.so|2480d7b4641ea17fbe81f0510b12cae41be9eb40
+vendor/lib64/libqesdk2_0.so|866be3ef972ee70a115847007c1216cb839ab9d9
+vendor/lib64/libqti-qesdk-secure.so|0713bfc7c105c02ebcd6aca89f067ad216b2ecc7
+vendor/lib64/vendor.qti.qesdhal@1.0.so|05c88967ab92127a811b3ea60b72c88a3836acfa
+vendor/lib64/vendor.qti.qesdhal@1.1.so|5a66351c450eae6122760f6ea0ece6684872619d
+vendor/lib64/vendor.qti.qesdhal@1.2.so|dd4df9937f35c089493657586e115972e6027a67
+vendor/lib64/vendor.qti.qesdhal@1.3.so|27f8f1bfc711648de42f94e3c5586066a69a11e2
+
 # QMI
 system/etc/permissions/privapp-permissions-qti.xml
 system/etc/sysconfig/qti_whitelist.xml
 vendor/bin/qmipriod
 vendor/etc/init/qmipriod.rc
-
-# RIL
-vendor/lib64/libdsi_netctrl.so
-
-# QMI
 vendor/lib64/libdsutils.so
-
-# RIL
-vendor/lib64/libqcmaputils.so
-
-# QMI
 vendor/lib64/libqdi.so
 vendor/lib64/libqdp.so
 vendor/lib64/libqmi_client_helper.so
+vendor/lib64/libqmiservices.so
+
+# QMI - from malmo_g W1UOS36H.35-39-8
+vendor/bin/irsc_util|67e79586081e6223558127c9b849474cfcbcf00a
+vendor/bin/qrtr-cfg|92c79d6052ab3403962dfb14e7fed08b353b89aa
+vendor/bin/qrtr-lookup|7e983e0ea3d43216bca6d666e5ab40f59d55d028
+vendor/bin/qrtr-ns|2eb3b4a15d71a7ca9ee6606c1497eaf1738a8b09
+vendor/etc/init/qmipriod.debug.rc|94d421875f35fdcb170070f20a221466ad87f97e
+vendor/etc/sec_config|38ed44170badad7ae9a05f53223e1addf8780083
+vendor/lib64/libidl.so|291d8985f76c780ef85c7982664820b3da96925b
+vendor/lib64/libmdmdetect.so|ca030ab768a1f7a645be523cb22a5580ce582ebc
+vendor/lib64/libqcci_legacy.so|c20d2e3f6146ecb3a19189bca43ed3462114816a
+vendor/lib64/libqmi.so|c5228b8a9fcbbb750b791a4f0fc2dbbf75d549d8
+vendor/lib64/libqmi_cci.so|0480bc28b1264357a915e5d935f7d7a7439c2c24
+vendor/lib64/libqmi_client_qmux.so|f6e87215ec46371299a1f5be810648be04f545cd
+vendor/lib64/libqmi_common_so.so|154f6d4d53ec6521497d0e7a3e9e8f7692ca3b6a
+vendor/lib64/libqmi_csi.so|a073999f376334a1a7473e8f5e3a5d40eb64547f
+vendor/lib64/libqmi_csvt_srvc.so|961002b48f348e635f2488ef8cb4431ae0367798
+vendor/lib64/libqmi_encdec.so|076f375866998e4b744f5a28982459669e64beb2
+vendor/lib64/libqmi_legacy.so|876948a6c95eee87659a33fc7712ee28cfca9bc1
+vendor/lib64/libqmiextservices.so|686eb97b1650b9ea5663770d5debd802cc5dd679
+vendor/lib64/libqmiservices_ext.so|808c0745f9e00a86a9f7fdcc8aa9e76cae99f3ef
+vendor/lib64/libqrtr.so|befeb55128e0fd18e5ce873f7ddc98157b3b4ce3
+vendor/lib64/libqsocket.so|cf4b20e8d048eb641749ab4fc00ce5e922a9c4c1
+vendor/lib64/libsmemlog.so|b52200df3f71493d30aa471e9d9610c08bba55ff
+vendor/lib64/libsystem_health_mon.so|6971d06b2d447bbcdc251bada1fbaf11c54213ab
+
+# QSPA - from malmo_g W1UOS36H.35-39-8
+system_ext/etc/init/qspa_system.rc|29f1d40483dce1a44efd9e895681a07233138fc2
+system_ext/etc/qspa/qspa_default.rc|e2e5b47222504e09b4dea7bd5b35c67dd114729a
+
+# QSPM - from malmo_g W1UOS36H.35-39-8
+vendor/bin/vendor.qti.qspmhal-service|79585c15824162900b27d04841bd8cc1ebb1917c
+vendor/etc/init/vendor.qti.qspmhal-service.rc|b9fd698739169d1485f437c437d2b83548670f5a
+vendor/etc/seccomp_policy/qspm.policy|87f5c78589f9efabee61683942a5b63ffeb5f22e
+vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml|b070cf5f9bbebe6d00ec7d845d7d60922656ac45
+vendor/lib64/libqspm-mem-utils-vendor.so|754a90d97d0985b4eb950290e62070744a5d6ef4
+vendor/lib64/vendor.qti.qspmhal-impl.so|14c697aba86ae1a1431355b31537011083a70b46
+vendor/lib64/vendor.qti.qspmhal-V1-ndk.so|fc26eaabdd56a53ba6e2e6f9e24ad02e9ec9d05c
+
+# QTEE - from malmo_g W1UOS36H.35-39-8
+vendor/etc/hal_uuid_map_b.xml|eb55160e20afc9da259debcf7b6d99611ae540e8
+vendor/etc/hal_uuid_map_config.xml|eb55160e20afc9da259debcf7b6d99611ae540e8
+vendor/etc/hal_uuid_map_d.xml|eb55160e20afc9da259debcf7b6d99611ae540e8
+vendor/etc/hal_uuid_map_de.xml|eb55160e20afc9da259debcf7b6d99611ae540e8
+vendor/etc/hal_uuid_map_dn.xml|eb55160e20afc9da259debcf7b6d99611ae540e8
+vendor/etc/hal_uuid_map_n.xml|eb55160e20afc9da259debcf7b6d99611ae540e8
+vendor/lib64/libqcbor.so|17d919f775d02e805dfc28f316437d06c4bba413
+
+# Radio
+system/framework/tcmclient.jar
+system_ext/framework/vendor.qti.ims.configservice-V1.0-java.jar
+system_ext/framework/vendor.qti.ims.configservice-V1.1-java.jar
+system_ext/framework/vendor.qti.ims.factory-V1.1-java.jar
+vendor/bin/qtigetprop
+vendor/bin/qtisetprop
+vendor/lib64/com.qualcomm.qti.imscmservice@1.0.so
+vendor/lib64/libcneqmiutils.so
+vendor/lib64/vendor.qti.hardware.slmadapter@1.0.so
+
+# Radio - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/libadropbox.so|339fb07f7f165f04872a823c7f29f6b1e8f90108
+
+# Remote FS - from malmo_g W1UOS36H.35-39-8
+vendor/bin/rmt_storage|e786939d3c81fe110d0acee1b5280d1999ae3e32
+vendor/etc/init/vendor.qti.rmt_storage.rc|bc212c6353c2ded44ae4d759605fbbe55aa4fa3f
 
 # RIL
 product/app/uimgbaservice/uimgbaservice.apk
@@ -163,19 +939,13 @@ system_ext/etc/permissions/qti_permissions.xml
 system_ext/framework/qcrilhook.jar
 system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk
 vendor/app/IWlanService/IWlanService.apk
-vendor/bin/hw/qcrilNrd
 vendor/bin/adpl
+vendor/bin/hw/qcrilNrd
 vendor/bin/ks
 vendor/bin/netmgrd
 vendor/bin/port-bridge
 vendor/bin/qmi_motext_hook
 vendor/bin/qti
-
-# Radio
-vendor/bin/qtigetprop
-vendor/bin/qtisetprop
-
-# RIL
 vendor/etc/data/dsi_config.xml
 vendor/etc/data/netmgr_config.xml
 vendor/etc/init/dataadpl.rc
@@ -250,6 +1020,7 @@ vendor/etc/qcril_database/upgrade/other/6_version_change_property_table_qcrilnr.
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy
 vendor/lib64/deviceInfoServiceModuleNr.so
 vendor/lib64/libconfigdb.so
+vendor/lib64/libdsi_netctrl.so
 vendor/lib64/liblog_vendor.so
 vendor/lib64/liblqe.so
 vendor/lib64/libmdmcutback.so
@@ -259,26 +1030,22 @@ vendor/lib64/libnetmgr_common.so
 vendor/lib64/libnetmgr_nr_fusion.so
 vendor/lib64/libnetmgr_rmnet_ext.so
 vendor/lib64/libnlnetmgr.so
+vendor/lib64/libqcmaputils.so
+vendor/lib64/libqcrildatactl.so
 vendor/lib64/libqcrilNr.so
 vendor/lib64/libqcrilNrFramework.so
 vendor/lib64/libqcrilNrLogger.so
 vendor/lib64/libqcrilNrQtiBus.so
 vendor/lib64/libqcrilNrQtiMutex.so
-vendor/lib64/libqcrildatactl.so
 vendor/lib64/libqmimotext.so
-
-# QMI
-vendor/lib64/libqmiservices.so
-
-# RIL
 vendor/lib64/libril-db.so
 vendor/lib64/libril-qc-ltedirectdisc.so
 vendor/lib64/libril-qc-radioconfig.so
 vendor/lib64/libril-qcril-hook-oem.so
 vendor/lib64/librilqmimiscservices.so
 vendor/lib64/librilqmiservices.so
-vendor/lib64/qcrilMarshal.so
 vendor/lib64/qcrild_libqcrilnrutils.so
+vendor/lib64/qcrilMarshal.so
 vendor/lib64/qtiril-utils.so
 vendor/lib64/qtiwakelock.so
 vendor/lib64/vendor.qti.hardware.radio.am@1.0.so
@@ -304,27 +1071,10 @@ vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.1.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.2.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_server@1.0.so
 
-# Ril - IMS (moto APK)
-system/etc/permissions/moto-telephony.xml:system_ext/etc/permissions/moto-telephony.xml
-system/framework/moto-telephony.jar:system_ext/framework/moto-telephony.jar
-
 # RIL - IMS
-system_ext/priv-app/ims/ims.apk|b4b60bed0c16b543206d42debcb8d808e2b12581|aa523eca8e93540b898d4d288645794b89902f33
-system_ext/lib64/libimsmedia_jni.so;SYMLINK=system_ext/priv-app/ims/lib/arm64/libimsmedia_jni.so|2be02c822dfe45d144b629448b2aa18a0088f557
 system_ext/app/ImsRcsService/ImsRcsService.apk
 system_ext/etc/permissions/vendor.qti.ims.rcsservice.xml
-
-# Radio
-system_ext/framework/vendor.qti.ims.configservice-V1.0-java.jar
-system_ext/framework/vendor.qti.ims.configservice-V1.1-java.jar
-
-# RIL - IMS
 system_ext/framework/vendor.qti.ims.connection-V1.0-java.jar
-
-# Radio
-system_ext/framework/vendor.qti.ims.factory-V1.1-java.jar
-
-# RIL - IMS
 system_ext/framework/vendor.qti.ims.factory-V2.0-java.jar
 system_ext/framework/vendor.qti.ims.factory-V2.1-java.jar
 system_ext/framework/vendor.qti.ims.factory-V2.2-java.jar
@@ -339,19 +1089,16 @@ system_ext/lib64/lib-imsvt.so;DISABLE_CHECKELF
 system_ext/lib64/lib-imsvtextutils.so;DISABLE_CHECKELF
 system_ext/lib64/lib-imsvtutils.so;DISABLE_CHECKELF
 system_ext/lib64/libimscamera_jni.so;SYMLINK=system_ext/priv-app/ims/lib/arm64/libimscamera_jni.so
+system_ext/lib64/libimsmedia_jni.so;SYMLINK=system_ext/priv-app/ims/lib/arm64/libimsmedia_jni.so|2be02c822dfe45d144b629448b2aa18a0088f557
 system_ext/lib64/vendor.qti.ImsRtpService-V1-ndk.so
 system_ext/lib64/vendor.qti.imsrtpservice@3.0.so
 system_ext/lib64/vendor.qti.imsrtpservice@3.1.so
+system_ext/priv-app/ims/ims.apk|b4b60bed0c16b543206d42debcb8d808e2b12581|aa523eca8e93540b898d4d288645794b89902f33
 vendor/bin/ims_rtp_daemon
 vendor/bin/imsdaemon
 vendor/etc/init/ims_rtp_daemon.rc
 vendor/etc/init/imsdaemon.rc
 vendor/etc/seccomp_policy/imsrtp.policy
-
-# Radio
-vendor/lib64/com.qualcomm.qti.imscmservice@1.0.so
-
-# RIL - IMS
 vendor/lib64/com.qualcomm.qti.imscmservice@2.0.so
 vendor/lib64/com.qualcomm.qti.imscmservice@2.1.so
 vendor/lib64/com.qualcomm.qti.imscmservice@2.2.so
@@ -404,48 +1151,341 @@ vendor/lib64/vendor.qti.ims.rcsuce@1.2.so
 vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so
 vendor/lib64/vendor.qti.imsrtpservice@3.0.so;MODULE_SUFFIX=_vendor
 
+# RIL - IMS (moto APK)
+system/etc/permissions/moto-telephony.xml:system_ext/etc/permissions/moto-telephony.xml
+system/framework/moto-telephony.jar:system_ext/framework/moto-telephony.jar
+
+# Runtime logging ABI - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/libdiag.so|a6e70ca4d5fe29e37140e9d9b91a2891068481cc
+
+# Secure Element - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/android.hardware.secure_element-service.qti|d1b7a9d3eec5c74e77ff179b505261a410a73bcb
+vendor/etc/init/android.hardware.secure_element-service.qti.rc|06ad8e067ef357d7450cb940bfc95d532b8b3a7d
+vendor/etc/vintf/manifest/secure_element-service.xml|02f760dccb8bf7b76446819dc75ecd029df1f70d
+vendor/lib64/hw/libEseUtils.so|fbe7a08c0d3571567808463d5574ff32c82bd9bc
+vendor/lib64/libGPQeSE.so|e0e6c85e5749cb4cc3be617011806f05bc6ce625
+
+# Sensor - configs
+vendor/etc/sensors/config/icm4x6xa.json
+vendor/etc/sensors/config/mot_camgest.json
+vendor/etc/sensors/config/mot_tap.json
+vendor/etc/sensors/config/sns_amd.json
+vendor/etc/sensors/config/sns_amd_sw_disabled.json
+vendor/etc/sensors/config/sns_amd_sw_enabled.json
+vendor/etc/sensors/config/sns_cm.json
+vendor/etc/sensors/config/sns_diag_filter.json
+vendor/etc/sensors/config/sns_fmv.json
+vendor/etc/sensors/config/sns_fmv_legacy.json
+vendor/etc/sensors/config/sns_geomag_rv.json
+vendor/etc/sensors/config/sns_gyro_cal.json
+vendor/etc/sensors/config/sns_mag_cal.json
+vendor/etc/sensors/config/sns_rmd.json
+vendor/etc/sensors/config/sns_rotv.json
+vendor/etc/sensors/config/sns_smd.json
+vendor/etc/sensors/config/sns_tilt_sw_enabled.json
+vendor/etc/sensors/config/sns_tilt_to_wake.json
+vendor/etc/sensors/config/sns_wrist_pedo.json
+vendor/etc/sensors/config/strait_bmi3x0_0.json
+vendor/etc/sensors/config/strait_default_sensors.json
+vendor/etc/sensors/config/strait_dynamic_sensors.json
+vendor/etc/sensors/config/strait_ltr569_0.json
+vendor/etc/sensors/config/strait_mmc56x3x_0_with_nfc.json
+vendor/etc/sensors/config/strait_mmc56x3x_0_without_nfc.json
+vendor/etc/sensors/config/strait_power_0.json
+vendor/etc/sensors/config/strait_qmc6308_0_with_nfc.json
+vendor/etc/sensors/config/strait_qmc6308_0_without_nfc.json
+vendor/etc/sensors/config/strait_qmi8658_0.json
+vendor/etc/sensors/hals.conf
+vendor/etc/sensors/proto/descriptor.proto
+vendor/etc/sensors/proto/mot_barocal.proto
+vendor/etc/sensors/proto/mot_camgest.proto
+vendor/etc/sensors/proto/mot_chopchop.proto
+vendor/etc/sensors/proto/mot_devorient.proto
+vendor/etc/sensors/proto/mot_dsp_usound.proto
+vendor/etc/sensors/proto/mot_flip.proto
+vendor/etc/sensors/proto/mot_ftm.proto
+vendor/etc/sensors/proto/mot_glance.proto
+vendor/etc/sensors/proto/mot_log.proto
+vendor/etc/sensors/proto/mot_lts.proto
+vendor/etc/sensors/proto/mot_ltv.proto
+vendor/etc/sensors/proto/mot_movement.proto
+vendor/etc/sensors/proto/mot_offbody.proto
+vendor/etc/sensors/proto/mot_probe.proto
+vendor/etc/sensors/proto/mot_proxcal.proto
+vendor/etc/sensors/proto/mot_stowed.proto
+vendor/etc/sensors/proto/mot_tap.proto
+vendor/etc/sensors/proto/mot_vsync.proto
+vendor/etc/sensors/proto/nanopb.proto
+vendor/etc/sensors/proto/sns_accel.proto
+vendor/etc/sensors/proto/sns_accel_cal.proto
+vendor/etc/sensors/proto/sns_activity_recognition.proto
+vendor/etc/sensors/proto/sns_ambient_light.proto
+vendor/etc/sensors/proto/sns_ambient_temperature.proto
+vendor/etc/sensors/proto/sns_amd.proto
+vendor/etc/sensors/proto/sns_aont.proto
+vendor/etc/sensors/proto/sns_basic_gestures.proto
+vendor/etc/sensors/proto/sns_bring_to_ear.proto
+vendor/etc/sensors/proto/sns_cal.proto
+vendor/etc/sensors/proto/sns_client.proto
+vendor/etc/sensors/proto/sns_cmc.proto
+vendor/etc/sensors/proto/sns_da_test.proto
+vendor/etc/sensors/proto/sns_device_mode.proto
+vendor/etc/sensors/proto/sns_device_orient.proto
+vendor/etc/sensors/proto/sns_diag.proto
+vendor/etc/sensors/proto/sns_diag_sensor.proto
+vendor/etc/sensors/proto/sns_direct_channel.proto
+vendor/etc/sensors/proto/sns_dpc.proto
+vendor/etc/sensors/proto/sns_ext_svc.proto
+vendor/etc/sensors/proto/sns_facing.proto
+vendor/etc/sensors/proto/sns_fmv.proto
+vendor/etc/sensors/proto/sns_formatter.proto
+vendor/etc/sensors/proto/sns_formatter_notify.proto
+vendor/etc/sensors/proto/sns_fw.proto
+vendor/etc/sensors/proto/sns_game_rv.proto
+vendor/etc/sensors/proto/sns_geomag_rv.proto
+vendor/etc/sensors/proto/sns_gravity.proto
+vendor/etc/sensors/proto/sns_gyro.proto
+vendor/etc/sensors/proto/sns_gyro_cal.proto
+vendor/etc/sensors/proto/sns_gyro_rot_matrix.proto
+vendor/etc/sensors/proto/sns_hall.proto
+vendor/etc/sensors/proto/sns_heart_beat.proto
+vendor/etc/sensors/proto/sns_heart_rate.proto
+vendor/etc/sensors/proto/sns_hinge_angle.proto
+vendor/etc/sensors/proto/sns_humidity.proto
+vendor/etc/sensors/proto/sns_mag.proto
+vendor/etc/sensors/proto/sns_mag_cal.proto
+vendor/etc/sensors/proto/sns_mot_factory_cal.proto
+vendor/etc/sensors/proto/sns_oem1.proto
+vendor/etc/sensors/proto/sns_offbody_detect.proto
+vendor/etc/sensors/proto/sns_pedometer.proto
+vendor/etc/sensors/proto/sns_pedometer_wrist.proto
+vendor/etc/sensors/proto/sns_physical_sensor_test.proto
+vendor/etc/sensors/proto/sns_pose_6dof.proto
+vendor/etc/sensors/proto/sns_ppg.proto
+vendor/etc/sensors/proto/sns_pressure.proto
+vendor/etc/sensors/proto/sns_proximity.proto
+vendor/etc/sensors/proto/sns_psmd.proto
+vendor/etc/sensors/proto/sns_registry.proto
+vendor/etc/sensors/proto/sns_resampler.proto
+vendor/etc/sensors/proto/sns_rgb.proto
+vendor/etc/sensors/proto/sns_rmd.proto
+vendor/etc/sensors/proto/sns_rotv.proto
+vendor/etc/sensors/proto/sns_sar.proto
+vendor/etc/sensors/proto/sns_sensor_temperature.proto
+vendor/etc/sensors/proto/sns_sig_motion.proto
+vendor/etc/sensors/proto/sns_std.proto
+vendor/etc/sensors/proto/sns_std_event_gated_sensor.proto
+vendor/etc/sensors/proto/sns_std_sensor.proto
+vendor/etc/sensors/proto/sns_std_type.proto
+vendor/etc/sensors/proto/sns_step_detect.proto
+vendor/etc/sensors/proto/sns_suid.proto
+vendor/etc/sensors/proto/sns_thermopile.proto
+vendor/etc/sensors/proto/sns_threshold.proto
+vendor/etc/sensors/proto/sns_tilt.proto
+vendor/etc/sensors/proto/sns_tilt_to_wake.proto
+vendor/etc/sensors/proto/sns_ultra_violet.proto
+vendor/etc/sensors/proto/sns_wrist_tilt_gesture.proto
+vendor/etc/sensors/proto/tcs3708.proto
+vendor/etc/sensors/sns_reg_config
+
+# Sensors - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/vendor.qti.hardware.sensorscalibrate-service|2908f29c73edf30e7c450c5cc0c2055e7e753219
+vendor/bin/init.qcom.sensors.sh|454c6de8c65b9ad1c41f063544871a4ba0665689
+vendor/bin/sensors.qti|58da8218ea0c003beb88901573ffec0a41cbdbaa
+vendor/bin/sns_mot_client|afc5782a806c7185cc59d2cec5d59bc8ee411d48
+vendor/bin/sscrpcd|4bb226502c6f3df0258e52e1d5f72cedc5cedf8e
+vendor/etc/init/init.vendor.sensors.rc|8d286f50fd261dc8843c6a208386b535cc07641e
+vendor/etc/init/vendor.qti.hardware.sensorscalibrate-service.rc|03a026a80f24343157abba0e4525a2cc247d8943
+vendor/etc/init/vendor.sensors.qti.rc|f34fc966af816b50f10ae7520b33863961a14478
+vendor/etc/init/vendor.sensors.sscrpcd.rc|df52901f1ad0fbc97d6070e28896a6be40154814
+vendor/etc/vintf/manifest/vendor-qti-hardware-sensorscalibrate.xml|7c0c4b82eee49ed249f406a7ad45a08c31713e4c
+vendor/lib64/libsdsprpc.so|2572111e5df84f71e7c956490f1425ed4ce49df1
+vendor/lib64/libsensorcal.so|a6ecd3d00467d6650d201e915531ec009c68ef3c
+vendor/lib64/libsensorndkbridge.so|03092c4573881bf2c3fcbeec3f39140b375d1c74
+vendor/lib64/libsensorslog.so|ef5fae6680d7611c245de33c3e42bc3d9fe04de0
+vendor/lib64/libsns_device_mode_stub.so|6ebea900d620149edf81c156bfef569fad1ea340
+vendor/lib64/libsns_fastRPC_util.so|e114b53d63c1966c1f436fe6e3564f5b09eeec8b
+vendor/lib64/libsns_low_lat_stream_stub.so|a0ac44bf0adc16552c4fc71de1ad300daa00cf44
+vendor/lib64/libsns_registry_skel.so|501b1b1890a752d74686f25eaa440b3883e04164
+vendor/lib64/libsnsapi.so|c8b1189440e029fffadc1fffbf24123dc55fd566
+vendor/lib64/libsnsdiaglog.so|29dab587bf84e43f2b94fb17cac40e90db12a9af
+vendor/lib64/libssc.so|f6fdc5e5ee8c02c343749f1b7f83015da594c346
+vendor/lib64/libssc_default_listener.so|2f12cb3cd435a571776922d09c06cde5b066268f
+vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so|2af54bb04967225e1d73e7c65ccf1add45ddafbd
+
 # Sensors - stock HAL with its own transport and protobuf libraries
 vendor/lib64/libsnsapi.so:vendor/lib64/libsnsapi-stock.so
 vendor/lib64/libssc.so:vendor/lib64/libssc-stock.so
 vendor/lib64/sensors.moto.so;DISABLE_CHECKELF
 vendor/lib64/sensors.ssc.so
 
-# Camera, Codec2 - stock C2D converter and its GPU blit backend
-vendor/lib64/libC2D2.so
-vendor/lib64/libc2d30_bltlib.so
-vendor/lib64/vendor.qti.hardware.vpp@1.2.so
+# Snapdragon Computer Vision Engine
+vendor/lib64/libscveCommon.so
+vendor/lib64/libscveCommon_stub.so
+vendor/lib64/libscveObjectSegmentation.so
+vendor/lib64/libscveObjectSegmentation_stub.so
+vendor/lib64/libscveObjectTracker.so
+vendor/lib64/libscveObjectTracker_stub.so
 
-# Gatekeeper - stock, must match the gatekeeper TA in the stock TZ
-vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
-vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
-vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
+# Soter - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/vendor.qti.hardware.soter-service|13ab8e6d078d95bf800cf22425c0531b50bd9b77
+vendor/bin/vendor.qti.hardware.soter-provision|70abee9557982eee4fe21cb10edbc106a6c0d116
+vendor/etc/init/vendor.qti.hardware.soter-service.rc|6ccfa26f710a2fd59359830f85b4fefe5094e6ef
+vendor/etc/vintf/manifest/vendor.qti.hardware.soter-service.xml|ad8aee67c4a81802e43df510b7ebe8e28af3d025
+vendor/lib64/hw/vendor.qti.hardware.soter-impl.so|bffea646de4d8691a7218fa0244f9874167aa84f
+vendor/lib64/vendor.qti.hardware.soter-V1-ndk.so|c9f7cfc0bf8a150e734a1775c235ab81b5cff4aa
 
-# Graphics Adreno firmware - stock
-modem/image/a615_zap.b00:vendor/firmware/a615_zap.b00
-modem/image/a615_zap.b01:vendor/firmware/a615_zap.b01
-modem/image/a615_zap.b02:vendor/firmware/a615_zap.b02
-modem/image/a615_zap.mdt:vendor/firmware/a615_zap.mdt
-vendor/firmware/a619_gmu.bin
-vendor/firmware/a630_sqe.fw
-vendor/firmware/a660_gmu.bin
-vendor/firmware/a660_sqe.fw
-vendor/firmware/a660_zap.b00
-vendor/firmware/a660_zap.b01
-vendor/firmware/a660_zap.b02
-vendor/firmware/a660_zap.elf
-vendor/firmware/a660_zap.mdt
-vendor/gpu/kbc/sequence_manifest.bin
-vendor/gpu/kbc/unified_kbcs_32.bin
-vendor/gpu/kbc/unified_kbcs_64.bin
-vendor/gpu/kbc/unified_ksqs.bin
+# Subsystem restart and ramdumps - from malmo_g W1UOS36H.35-39-8
+vendor/bin/ssr_diag|b07bf0053167dfa498c39190d647d61992aa70ce
+vendor/bin/ssr_setup|5893a884af9b84accd20a662dfe5e25fbd9fc7a5
+vendor/bin/subsystem_ramdump|43cfe668965f795c168f02130b964fa6474307c9
 
-# Keymaster - stock, must match the Keymaster 4 TA in the stock TZ
-vendor/bin/hw/android.hardware.keymaster@4.1-service-qti
-vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc
-vendor/lib64/libkeymasterdeviceutils.so
-vendor/lib64/libkeymasterprovision.so
-vendor/lib64/libkeymasterutils.so
-vendor/lib64/libqtikeymaster4.so
+# TEE Connector - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/vendor.qti.hardware.qteeconnector@1.0-service|13d064e32647f9f9fb727d8ac4a7b36523d6f935
+vendor/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc|f323f397be935ec9c385ef7bac2cebeb7c64cfc1
+vendor/etc/vintf/manifest/vendor.qti.hardware.qteeconnector@1.0-service.xml|b8dd749b6cdb24c06c1cf2c12f513160966d0185
+vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so|e275a5df30ff861aae30c3cc2f6ca4515d3a1f71
+vendor/lib64/libGPMTEEC_vendor.so|c038d4239fe5ac5b66f4b64f717112efe3c98185
+vendor/lib64/libGPreqcancel_svc.so|45f254d98b1b6eda11dc76c35bb045293d3238b8
+vendor/lib64/libGPTEE_vendor.so|520f3dbe9e371b60436f1fc0ac20b14e30012731
+vendor/lib64/libQTEEConnector_vendor.so|898c220125fdee5b6194c146a9d9c894057f819f
+vendor/lib64/vendor.qti.hardware.qteeconnector-V1-ndk.so|26162edad753f7d8e3203827ff5597f897e409aa
+vendor/lib64/vendor.qti.hardware.qteeconnector@1.0.so|60ea25ae647a279ef1a925ef4875b2016ed5d2ac
 
-# Motorola boot logging
-vendor/bin/mbm_spy
+# TFTP - from malmo_g W1UOS36H.35-39-8
+vendor/bin/tftp_server|d75e948772377b81629deea3cac4b3dbe87856bb
+vendor/etc/init/vendor.qti.tftp.rc|e06161bd3638dc952f360f238ba672d591f6d28b
+
+# Thermal (Configs)
+vendor/etc/thermal-engine-fogos-camera.conf
+vendor/etc/thermal-engine-fogos-game-normal.conf
+vendor/etc/thermal-engine-fogos-game-perf.conf
+vendor/etc/thermal-engine-fogos.conf
+vendor/etc/thermal-engine.conf
+
+# Thermal - from malmo_g W1UOS36H.35-39-8
+vendor/bin/thermal-engine-v2|2be47a67bd0fc319b99d0e4ddba06b1610827d1b
+vendor/etc/init/init_thermal-engine-v2.rc|8c5e6cb8131c75b9fb6429ae5aef02f0c3a0e28b
+vendor/lib64/libthermalclient.so|23b533c9557c466008dc66cde48705be96fb6d82
+
+# Time Services - from malmo_g W1UOS36H.35-39-8
+vendor/app/TimeService/TimeService.apk|e4d09988ef2266f7e2e82dc72699a94878c73acc
+vendor/bin/time_daemon|3ef0d58eee7935ea77ef03dc3c1b6c1f57331437
+vendor/etc/init/init.time_daemon.rc|b253ca2a498757e14e1d7a051bf504ae09218f51
+vendor/lib64/libtime_genoff.so|0fce293a6d8758e0bb5d556a383274b08c5aec82
+
+# Touch firmware
+vendor/etc/motorola/12m/chipone-icnl9916c_120hz_hd_plus_vid-primary-fogos.ini
+vendor/firmware/chipone_firmware.bin
+vendor/firmware/csot_focal_test_limits.ini
+vendor/firmware/focaltech-csot-ft3681-22-0000-fogos.bin
+vendor/firmware/goodix-tm-gt9916S-23051702-646483c4-fogos.bin
+vendor/firmware/ILITEK_FW
+
+# Trusted User Interface - from malmo_g W1UOS36H.35-39-8
+vendor/lib64/libloadtrusteduiapp.so|a969075c8dc88746ed2f20ec4c8801de08b61827
+vendor/lib64/libminkdescriptor.so|bc890221c9ac0766f05ef9a36172ece613b717b2
+vendor/lib64/libminksocket_vendor.so|f0c6f05b0be0642f9b7c61dce4b131f28299b117
+vendor/lib64/libsi.so|b9d3abd09949ced9623bc08631e5e6e0b87e8f82
+vendor/lib64/libTrustedUIAIDL.so|67920da7f2230946cf00729859ad26b8150cbcbd
+vendor/lib64/libTxPwrJni.so|110219f171183582e40484aead15284299fd4485
+vendor/lib64/vendor.qti.hardware.trustedui-V1-ndk.so|37c42052618116ff8d2ecfe23f08372377ed4825
+
+# VPP - from malmo_g W1UOS36H.35-39-8
+vendor/bin/hw/qconfigservice|2f721b659cb0553f364c03f862a82f772d4f19aa
+vendor/etc/init/qconfig.rc|101403975de90b136209eff6ef055ccb277de403
+vendor/etc/vintf/manifest/vendor.qti.hardware.qconfig-service.xml|bcb143779d86d5b6c6fd660fc51da76698e8f9d9
+vendor/lib64/libqconfigclient.so|d8a88f79b3195df73f34d172ae535542bde6f3a1
+vendor/lib64/vendor.qti.hardware.qconfig-V1-ndk.so|c39768244fe15ec6b7082a0696457844e281abc3
+vendor/lib64/vendor.qti.hardware.vpp@1.1.so|3fef9b394071b5ae0d3ee3912d02c2bd8e42139b
+
+# VPU Firmware - from malmo_g W1UOS36H.35-39-8
+vendor/firmware/vpu20_1v.mbn|c717c641ffd5cfc448d3fa6a7a3d3b8336cd56a5
+vendor/firmware/vpu20_1v_unsigned.mbn|eb5c69bfa496f994ca2da2ca8806055e77505e3d
+vendor/firmware/vpu20_4v.mbn|0c14ad06f75ec3b85383c83adfb55913f2b78177
+vendor/firmware/vpu20_4v_unsigned.mbn|dd926a5a7429f31051dd320e7457436ea4de060d
+
+# Wi-Fi - from malmo_g W1UOS36H.35-39-8
+vendor/bin/cnss-daemon|c9bc4b96a14c5fb17e5a09b216a23f38e86bf690
+vendor/etc/init/init.vendor.wlan.rc|a4d45be8c1e12d4690adbb9a79e882b2f094b2da
+vendor/etc/wifi/p2p_supplicant_overlay.conf|0725cc89d1658b695f0345490dc5cab61c912480
+vendor/etc/wifi/WCNSS_mot_cfg.ini;SYMLINK=vendor/firmware/wlan/qca_cld/WCNSS_mot_cfg.ini|c4abdd60b05425c853d36385591bdb0a54efe8b7
+vendor/etc/wifi/WCNSS_qcom_cfg.ini;SYMLINK=vendor/firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini|866188f6dd35e691570e3e599fd8ca399c5ee3f2
+vendor/etc/wifi/wpa_supplicant_overlay.conf|fe59350d3a47eacb35370a656d596b1b4f9a22d9
+vendor/lib64/libcert_parse.wpa_s.so|efbfd537c14e7f068da164b4e8878c75a50c1921
+
+# Widevine DRM - from malmo_g W1UOS36H.35-39-8
+vendor/apex/com.google.android.widevine.nonupdatable.apex|522c687fc5fdcff4ff89ca36b57a5c03420448dc
+vendor/lib64/liboemcrypto.so|e63c41f7bfc9f527536705681aa510a0dae8904a
+vendor/lib64/libtrustedapploader.so|db389d10fe4f7e8713c00ccd37149780ab72bcde
+
+# WiFi Display (system) - from malmo_g W1UOS36H.35-39-8
+system/framework/WfdCommon.jar;BOOT_JAR|f196073cf1b000106c89ff600ef9ef70ce4c360c
+system_ext/bin/wfdservice64|589621520da356f6724dbe17c5f1209ef1fc7490
+system_ext/etc/init/wfdservice.rc|907def8565d8f91f531ca7dfad880af05d540b0c
+system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml|6669d5ee462c981663b8ac573d84d334e4eed96c
+system_ext/etc/seccomp_policy/wfdservice64.policy|1e331272649395423b11c575892e0bdc9433b820
+system_ext/etc/wfdconfigsink.xml|d718bc1ccb3e6e52a0af7bf4de62445c0b083651
+system_ext/lib64/libmmrtpdecoder.so|5324c851a20cecae3de825e3f438e3bbfe780ca5
+system_ext/lib64/libmmrtpencoder.so|4653d181f1808c1ca67675f55a81ec2cdb1b27c3
+system_ext/lib64/libwfdavenhancements.so|dad0add27e5082e2f9ad6aea06294d3851818178
+system_ext/lib64/libwfdclient.so|bfd05e0b5306f6f3c734e4218ef2f0d9364bf6e2
+system_ext/lib64/libwfdcommonutils.so|c4b22b8dddb7e898f072d514a1287ebab43d7fb3
+system_ext/lib64/libwfdconfigutils.so|0ff9dd9108677da94f05aeae636bb4bb89adef05
+system_ext/lib64/libwfddisplayconfig.so|6d5ed77a65d765e48a23f3519c6c7a5005945086
+system_ext/lib64/libwfdmminterface.so|cc61087a298aff53c32832cac5256606e202ce29
+system_ext/lib64/libwfdmmsink.so|122c1e66fc0e922dadb138be865c07dc2a28cd63
+system_ext/lib64/libwfdmmsrc_system.so|03012df1d5200fabc1d51c13506e59558218a507
+system_ext/lib64/libwfdnative.so;SYMLINK=system_ext/priv-app/WfdService/lib/arm64/libwfdnative.so|6e1fa5c51a1e7f2c23c5cee030c1ba5e62dabfb1
+system_ext/lib64/libwfdrtsp.so|bd7e26557b753214be53c233c3e2deac062c269c
+system_ext/lib64/libwfdservice.so|434daf60255208572a715cb07887640947334633
+system_ext/lib64/libwfdsinksm.so|0ad7086e7231b43db55bed59a44bd9dab5385b51
+system_ext/lib64/libwfduibcinterface.so|de8ae1660abbd14a6df278ae3e0e56296cefea19
+system_ext/lib64/libwfduibcsink.so|2f6debd17ed86e0fc73502b6318f5704dec8c4fa
+system_ext/lib64/libwfduibcsinkinterface.so|70fa6a4228df4a849220c6f375078d689dedcd76
+system_ext/lib64/libwfduibcsrc.so|d4c86e85be9622eca5cb5e095c6ec935e5c7d86a
+system_ext/lib64/libwfduibcsrcinterface.so|587457b2a5f33f996966f2d35ec4af421a6ea6df
+system_ext/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so|ab8766f017f49bce0ee765fdab7241703084426f
+system_ext/lib64/vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk.so|862439ea491b4b88c812bcc6b240076e309c0f9b
+system_ext/priv-app/WfdService/WfdService.apk|2a84122d3e42cd0d92b1fe305321f6a027a81d41
+
+# WiFi Display (vendor) - from malmo_g W1UOS36H.35-39-8
+vendor/bin/wfdhdcphalservice|4d34c014a48e9f5aa1d81b8c4cd704b229475796
+vendor/bin/wfdvndservice|d7fcf9ec7f34b81f1577a7d3317d0774514c7495
+vendor/bin/wifidisplayhalservice|c3564b0df3e9d47db93a644f7e831fdfc47c1c4f
+vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc|c266f08783a17f6583e3f22c85e55b0c200442ea
+vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc|576ce4393b7746b77a230745aa9e9ee3bd31b17d
+vendor/etc/init/wfdvndservice.rc|42e28fb8e0bf00620d7b9939b5bd3164ca671033
+vendor/etc/seccomp_policy/wfdhdcphalservice.policy|f7bb51d41ad6fbdfaa036e698b339e5134e0ef95
+vendor/etc/seccomp_policy/wfdvndservice.policy|e743e2d06cab6ce99ce18f972e210c12936cfc4d
+vendor/etc/seccomp_policy/wifidisplayhalservice.policy|8dab178486acf4dc5453ad0eddd43af06002fec4
+vendor/etc/wfdconfig.xml|93b0c8039b31224d0102042eed25879d68a59995
+vendor/lib64/aidl_hdcp_interface-V1-ndk.so|ab7c48808c9ba7f51cbda34fbd4576ac6b6d33bc
+vendor/lib64/libDxHdcp.so|f885727eade7e2aa2d5b0b90ef56427c2a7cc072
+vendor/lib64/libDxHdcp_ext.so|75b270bc7467248dabe8da2a783544d3d6b6b4de
+vendor/lib64/libFileMux_proprietary.so|a51ab4a7423cd52e12881c6bc0ee72af8dc4669e
+vendor/lib64/libmmosal_vendor.so|eb39e757bb6a02b127adc6fc5c1c849db1e4a1b5
+vendor/lib64/libmmrtpdecoder_vendor.so|872b86385e3a5a58d9fe3a27412ad51efc27ac4a
+vendor/lib64/libmmrtpencoder_vendor.so|1ff2f4bcee184a53dcb952bb51737f0ca8a3c7b2
+vendor/lib64/libwfdcodecv4l2_proprietary.so|955ac3c6d0694f24bf35c5321d0876c8bf445812
+vendor/lib64/libwfdcommonutils_proprietary.so|a724c8b61bcc446925031e62b36cdea4c82316ec
+vendor/lib64/libwfdconfigutils_proprietary.so|ca44e9ea1bd3f3840714b48499e0094cc830e63e
+vendor/lib64/libwfddisplayconfig_vendor.so|e96d93061553ccd14fa2c942630ddbb967f6ba35
+vendor/lib64/libwfdhdcpcp.so|4b7a2c403109a40daa58b5b1bef1a9b58b512279
+vendor/lib64/libwfdhdcpservice_proprietary.so|e519ac36d736ae245141cd7ea3a3665d51b9016e
+vendor/lib64/libwfdmminterface_proprietary.so|dedc26dae49fa78093df6f39ac59cde4d2dbd82e
+vendor/lib64/libwfdmmservice_proprietary.so|fae0e09a5aa93b16c1876f0906595c7499c8f3b3
+vendor/lib64/libwfdmmsrc_proprietary.so|7fc61cf4db341c2ebd66bbd7bc0fcd49f47a913a
+vendor/lib64/libwfdmodulehdcpsession.so|299bf4ab144476cb4d0013c1f84fd9a0578f9ce2
+vendor/lib64/libwfdrtsp_vendor.so|d752cd7f199dfa56cb4d887310d0bafce79764e8
+vendor/lib64/libwfdsessionmodule.so|125e88f66c605610d8746dfc54bfa6cac8a8ffe7
+vendor/lib64/libwfdsourcesession_proprietary.so|3504034dfb3347fd7f1c1f0cad98535f679f6bed
+vendor/lib64/libwfdsourcesm_proprietary.so|f6851a30a7fd9e13581c590332d609acad8aa68e
+vendor/lib64/libwfduibcinterface_vendor.so|84d5a22652d92d3a9f457fd361c5590eb3ae1374
+vendor/lib64/libwfduibcsink_vendor.so|d0b2e3a3e320d09f87da6a0d2932d8b1a1676d25
+vendor/lib64/libwfduibcsinkinterface_vendor.so|af7a62f2dba1e7bfefad3687deb4bbdc7b058561
+vendor/lib64/libwfduibcsrc_vendor.so|5337c197f0172a594b2203e8c7967988335a3219
+vendor/lib64/libwfduibcsrcinterface_vendor.so|63974a0029938ce02b977fa9183a6c16a152ff7a
+vendor/lib64/libwfdutils_proprietary.so|4a7bb2d416093e7eeb8daedb8402e87993154a26
+vendor/lib64/vendor.qti.hardware.wifidisplaysession@1.0.so;MODULE_SUFFIX=_vendor|9cfded431d93f7adeba242e7d38bef18cf9dc7a9
+vendor/lib64/vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl.so|619e3a2e88408f9afba8df3cbe69ce9c41d16abf
