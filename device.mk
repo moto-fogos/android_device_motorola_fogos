@@ -25,18 +25,33 @@ $(call inherit-product, hardware/qcom-caf/common/common.mk)
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
 PRODUCT_PACKAGES += \
+    FrameworkResOverlayFogos \
     FrameworksResCommon \
+    FrameworksResFogos \
     FrameworksResProduct \
     FrameworksResTarget \
+    FrameworksResXT2363-8 \
     LineageApertureAppCommon \
     LineageSdkOverlayCommon \
     LineageSettingsProviderOverlayCommon \
     NcmTetheringOverlay \
+    NfcOverlayFogos \
+    SettingsOverlayXT2363-1 \
+    SettingsOverlayXT2363-2 \
+    SettingsOverlayXT2363-3 \
+    SettingsOverlayXT2363-5 \
+    SettingsOverlayXT2363-8 \
     SettingsProviderResCommon \
+    SettingsProviderResFogos \
+    SettingsProviderResXT2363-8 \
     SettingsResCommon \
+    SettingsResFogos \
+    SystemUIOverlayFogos \
     SystemUIResCommon \
+    SystemUIResFogos \
     TelephonyResCommon \
     TelephonyResProduct \
+    WifiOverlayFogos \
     WifiResCommon \
     WifiResTarget
 
