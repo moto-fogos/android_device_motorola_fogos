@@ -121,6 +121,10 @@ $(foreach f,audio_platform_info.xml audio_io_policy.conf, \
 # Board API level
 BOARD_SHIPPING_API_LEVEL := 30
 
+# Boot animation
+TARGET_SCREEN_HEIGHT := 1600
+TARGET_SCREEN_WIDTH := 720
+
 # Boot control
 PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti \
