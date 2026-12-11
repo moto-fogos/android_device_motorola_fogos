@@ -25,19 +25,19 @@ BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_RAMDISK_USE_LZ4 := true
+BOARD_USES_GENERIC_KERNEL_IMAGE := true
 BOARD_MKBOOTIMG_ARGS := --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+BOARD_USES_QCOM_MERGE_DTBS_SCRIPT := true
 TARGET_NEEDS_DTBOIMAGE := true
-TARGET_KERNEL_VERSION := 6.1
-KERNEL_PREBUILT_PATH ?= device/motorola/fogos-kernel/6.1
-TARGET_FORCE_PREBUILT_KERNEL := true
-TARGET_PREBUILT_KERNEL := $(KERNEL_PREBUILT_PATH)/Image
-TARGET_KERNEL_SOURCE := $(KERNEL_PREBUILT_PATH)/kernel-headers
-TARGET_KERNEL_CONFIG := fogos_prebuilt_defconfig
-TARGET_PREBUILT_KERNEL_HEADERS := $(KERNEL_PREBUILT_PATH)/kernel-uapi-headers.tar.gz
-TARGET_BOARD_KERNEL_HEADERS := $(KERNEL_PREBUILT_PATH)/kernel-headers
-BOARD_PREBUILT_DTBIMAGE_DIR := $(KERNEL_PREBUILT_PATH)/dtb
-BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PREBUILT_PATH)/dtbo.img
+TARGET_MERGE_DTBS_WILDCARD := blair-moto-fogos-base
+TARGET_MERGE_DTBOS_WILDCARD := blair-fogos-*-overlay
+TARGET_KERNEL_SOURCE := kernel/motorola/sm6375
+TARGET_KERNEL_CONFIG := \
+    gki_defconfig \
+    vendor/blair_GKI.config \
+    vendor/ext_config/moto-blair.config \
+    vendor/ext_config/moto-blair-fogos.config
 # The bootloader rewrites the serial console arguments to null itself, but
 # fails to boot when they are absent; keep them as on stock.
 BOARD_KERNEL_CMDLINE := \
@@ -55,13 +55,42 @@ BOARD_KERNEL_CMDLINE := \
     androidboot.hab.csv=8 \
     log_buf_len=2M \
     pstore.compress=none
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/modules.load.recovery))
+
+# Kernel modules
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules/modules.load.recovery))
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD)
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(addprefix $(KERNEL_PREBUILT_PATH)/modules/,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD))
-BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(KERNEL_PREBUILT_PATH)/vendor_modules/*.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PREBUILT_PATH)/modules.load.vendor))
-BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(KERNEL_PREBUILT_PATH)/modules.blocklist
-BOARD_DO_NOT_STRIP_VENDOR_MODULES := true
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/modules/modules.load.vendor))
+BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(DEVICE_PATH)/modules/modules.blocklist
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE)
+BOOT_KERNEL_MODULES := $(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD)
+
+TARGET_KERNEL_EXT_MODULE_ROOT := kernel/motorola/sm6375-modules
+TARGET_KERNEL_EXT_MODULES := \
+    motorola/legacy/fogos \
+    qcom/opensource/graphics-kernel \
+    qcom/opensource/display-drivers \
+    qcom/opensource/securemsm-kernel \
+    qcom/opensource/dsp-kernel \
+    qcom/opensource/mmrm-driver \
+    qcom/opensource/video-driver \
+    qcom/opensource/bt-kernel \
+    qcom/opensource/wlan/platform \
+    qcom/opensource/wlan/qcacld-3.0 \
+    qcom/opensource/datarmnet-ext/mem \
+    qcom/opensource/dataipa/drivers/platform/msm \
+    qcom/opensource/datarmnet/core \
+    qcom/opensource/datarmnet-ext/offload \
+    qcom/opensource/datarmnet-ext/shs \
+    qcom/opensource/datarmnet-ext/perf \
+    qcom/opensource/datarmnet-ext/perf_tether \
+    qcom/opensource/datarmnet-ext/wlan \
+    motorola/drivers/moto_binder \
+    motorola/drivers/moto_mmap_fault \
+    motorola/drivers/power/wakeup_sources \
+    motorola/drivers/moto_f_usbnet \
+    motorola/drivers/moto_netopt/con_dfpar \
+    qcom/opensource/camera-kernel \
+    motorola/drivers/media/platform/msm/camera/cam_sensor_module/cam_cci
 
 # Platform
 BOARD_USES_QCOM_HARDWARE := true
@@ -119,7 +148,7 @@ ODM_MANIFEST_SKUS := b d dn n
 $(foreach sku,$(ODM_MANIFEST_SKUS), \
     $(eval ODM_MANIFEST_$(call to-upper,$(sku))_FILES := $(DEVICE_PATH)/sku/manifest_$(sku).xml))
 
-# The prebuilt kernel ships msm_video; expose the Qualcomm hardware Codec2 store.
+# The kernel ships msm_video; expose the Qualcomm hardware Codec2 store.
 SM6375_HW_VIDEO ?= true
 ifeq ($(SM6375_HW_VIDEO),true)
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest_c2_video.xml

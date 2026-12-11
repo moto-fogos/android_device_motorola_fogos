@@ -443,9 +443,6 @@ PRODUCT_PACKAGES += \
 # Inherit from vendor blobs
 $(call inherit-product, vendor/motorola/fogos/fogos-vendor.mk)
 
-# Kernel headers
-$(call soong_config_set_bool,qcom_kernel,use_prebuilt_headers,true)
-
 # Qualcomm platform
 PRODUCT_BOARD_PLATFORM := blair
 PRODUCT_USES_QCOM_HARDWARE := true
